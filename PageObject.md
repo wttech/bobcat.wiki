@@ -1,5 +1,9 @@
-# Page Object
+# Page Object and Page Factory
 ## Introduction
+Selenium references: 
+https://github.com/SeleniumHQ/selenium/wiki/PageFactory
+https://github.com/SeleniumHQ/selenium/wiki/PageObjects
+
 PageObject is a central concept of the Bobcat. It's a term derived from Selenium framework and it means a class that encapsulates page HTML and exposes page features:
 
 Page object class example:
@@ -45,8 +49,7 @@ public class LoginPage {
 
 ## Nested page objects
 Sometimes it may happen that HTML structure is too complicated to be represented by one class and it makes sense to split it into multiple classes. Consider a following page:
-
-IMAGE IMAGE IMAGE
+![page object image](assets/pageobject.png)
 
 We'll split its markup in two parts: the outer HTML will be represented as LoginPage and the inner as LoginBox. Bobcat allows to nest one page object into another:
 
