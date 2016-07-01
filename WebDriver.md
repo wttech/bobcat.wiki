@@ -1,6 +1,7 @@
 ## WebDriver
 
 ### How to access WebDriver
+Selenium reference: http://www.seleniumhq.org/docs/03_webdriver.jsp#introducing-webdriver
 
 There is no need for manual WebDriver creation. In order to user WebDriver instance just inject it into the class.
 
