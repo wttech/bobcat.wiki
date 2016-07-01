@@ -8,4 +8,15 @@ To use BobcatWait just inject it into your class.
 private BobcatWait wait;
 ```
 
+## ExpectedConditions
+### UrlExpectedConditions
+```java
+wait.withTimeout(10).until(UrlExpectedConditions.pageUrlContains("/home"));
+```
+
+### CommonExpectedConditions
+```java
+wait.withTimeout(10).until(CommonExpectedConditions.elementHasAttributeWithValue(menu, "class", "visible"));
+```
+
 
