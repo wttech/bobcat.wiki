@@ -23,7 +23,7 @@ install(new TrafficModule());
 ```
 
 ###Write a test
-```
+```java
   //Inject TrafficAnalyzer
   @Inject
   private TrafficAnalyzer analyzerUnderTest;
