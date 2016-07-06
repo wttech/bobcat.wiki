@@ -1,17 +1,17 @@
 # How to write 'hello world' test case?
 
-The easiest way to start playing with Bobcat is to generate new Maven project from archetype.
+Do you want to start playing with Bobcat framework? There is no easiest way as start by example. Let’s start and generate project from archetype.
 
 ## Archetype
 
-In order to generate new project from archetype just type following command in the commandline:
+In order to generate new project from archetype please type following command in the command line:
 
 ```
 //TODO
 mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=5-SNAPSHOT
 ```
 
-select an archetype that you want to generate:
+select an archetype you want to generate:
 
 ```
 //TODO
@@ -28,7 +28,7 @@ Define value for property 'version':  1.0-SNAPSHOT: : 1.0.0
 Define value for property 'package':  com.cognifde.qa.bb: : com.hello.world
 ```
 
-When the project will be successfully created your console should display something like:
+When the project is successfully created your console should display something like:
  
 ```
 [INFO] ----------------------------------------------------------------------------
@@ -88,13 +88,13 @@ When the project will be successfully created your console should display someth
 
 ## Running sample AEM test cases
 
-1. Edit /src/main/config/integration/instances.properties and provide your AEM instance details,
-2. Edit /src/main/config/common/webdriver.properties and provide your browser details,
-3. Execute following command from the commandline:
+1. Edit _/src/main/config/integration/instances.properties_ and provide your AEM instance details,
+2. Edit _/src/main/config/common/webdriver.properties_ and provide your browser details,
+3. Execute following command from the command line:
 ```
 mvn clean test -Pintegration
 ```
-4. Enjoy!
+
 
 
 ## First test case
