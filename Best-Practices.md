@@ -172,7 +172,7 @@ Properties file:
 ```bash
 example.product=/some/example/product.html
 ```
-Feature fileL
+Feature file:
 ```gherkin
 ...
 And I am on example.product page
