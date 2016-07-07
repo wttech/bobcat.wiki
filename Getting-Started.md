@@ -257,7 +257,7 @@ public class HomePage {
   }
 }
 ```
-look again at this peace of code:
+look again at this piece of code:
 ```java
   @FindBy(id = "p-search")
   private SearchComponent searchComponent;
