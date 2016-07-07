@@ -218,7 +218,7 @@ mvn clean test -Pintegration
 
 ### JUnit
 
-Lets write your first test case in Bobcat! The test will open wikipedia and search for 'hello world'.
+Let's write your first test case in Bobcat! The test will open wikipedia and search for 'hello world'.
 
 #### Page Object
 
@@ -311,7 +311,7 @@ public class DefinitionPage {
 
 #### Test case
 
-Lets write first test case
+Let's write first test case
 
 ```java
 package com.hello.world.wikipedia;
