@@ -262,7 +262,7 @@ look again at this piece of code:
   @FindBy(id = "p-search")
   private SearchComponent searchComponent;
 ```
-In Bobcat you can put one page object inside another, using @FindBy annotation! Works with Lists also - proved experimentally!
+In Bobcat you can put one page object inside another, using @FindBy annotation! Works with Lists also - proven experimentally!
 
 * search component
 
