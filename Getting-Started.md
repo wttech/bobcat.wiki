@@ -161,7 +161,7 @@ Test cases written in Java are in com.hello.world package in test directory:
  |           │               └───summer
 ```
 
-##### BDD Archetype
+###### BDD Archetype
 
 Test cases written in Gherkin are in features in directory:
 
