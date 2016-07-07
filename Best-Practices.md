@@ -1,10 +1,10 @@
 # Best practices
 
-As in each framework, things in Bobcat also can be done in mulitple ways. This page will guide you about most common mistakes and tell you how to create good, readable and reliable tests. 
+As in each framework, things in Bobcat also can be done in multiple ways. This page will guide you about most common mistakes and tell you how to create good, readable and reliable tests. 
 
 ## Do not write assertions inside page objects
 
-This is not proper way to indicate wheter some test case should pass or not as it's not page object's responsibility. Page object should describe only a contract between a user and the page. It should be a tool to control it and to use it. When we are talking about test cases and generally about testing we should base on _Gherkin features_. Gherking feature is a file that describes a functionality to be tested. Features consist of one or more scenarios. Each scenario has it's steps which can pass or fail. Each step is backed up by it's implementation that we should create. Let's take a look at the example. The follwing scenario is checking if the user is getting error message after providing wrong credentials: 
+This is not proper way to indicate wheter some test case should pass or not as it's not page object's responsibility. Page object should describe only a contract between a user and the page. It should be a tool to control it and to use it. When we are talking about test cases and generally about testing we should base on _Gherkin features_. Gherkin feature is a file that describes a functionality to be tested. Features consist of one or more scenarios. Each scenario has it's steps which can pass or fail. Each step is backed up by it's implementation that we should create. Let's take a look at the example. The following scenario is checking if the user is getting error message after providing wrong credentials: 
 ```gherkin
 @serviceLogin
 Feature: Login
@@ -106,7 +106,7 @@ public class ExampleTest {
 }
 ```
 
-This code snippet tells the Test Runner that each item annotated with _@serviceLogin_ should be runned. If we want to run only one scenario with login fail, we could provide here _@loginFailScenario_ - then only this scenario will be executed. We could also annotate things with marker annotation such as _@disabled_. Then in our runner it should be prepended with "~" sign. This tells the runner to skip executions of elements tagged with _@disabled_ annotation. Example:
+This code snippet tells the Test Runner that each item annotated with _@serviceLogin_ should be run. If we want to run only one scenario with login fail, we could provide here _@loginFailScenario_ - then only this scenario will be executed. We could also annotate things with marker annotation such as _@disabled_. Then in our runner it should be prepended with "~" sign. This tells the runner to skip executions of elements tagged with _@disabled_ annotation. Example:
 
 ```gherkin
 @serviceLogin
@@ -172,7 +172,7 @@ Properties file:
 ```bash
 example.product=/some/example/product.html
 ```
-Feature file
+Feature fileL
 ```gherkin
 ...
 And I am on example.product page
@@ -187,7 +187,7 @@ Scenario step implementation:
  }
  ```
 
- > Ok, but putting some property keys in the scenario steps reduces it's readibility and introduces some technical aspects which are not wanted here...
+ > Ok, but putting some property keys in the scenario steps reduces it's readability and introduces some technical aspects which are not wanted here...
 
 That's of course true and you can use Cucumber's _@Transform_ annotation and implement your _PropertyTransformer_ to get rid of technicals. 
 
@@ -219,12 +219,12 @@ With such annotated parameter, we could write our scenario step like this:
 And I am on Example Product page
 ...
 ```
-The Property Transformer will transofrm the "Example Product" string into _example.product_ key by trimming, lowercasing and replacing spaces with periods from the parameter string variable. It can improve scenarios readability a lot!
+The Property Transformer will transform the "Example Product" string into _example.product_ key by trimming, lowercasing and replacing spaces with periods from the parameter string variable. It can improve scenarios readability a lot!
 
 
 
 ### Using transformers as normalizers
-As we all know, computers tend to start counting from zero. This is not natural for humans. Let's say that we have a table that represents bullet list elements, where each one has it's oridinal numer. When we start our numbering from one it will be more readable for no-tehcnial persons and improve readibility of our scenarios. But we have to map these numbers with appropriate indexes of our collection holding this elements in our code. We can implement a number normalizer to handle it. Example: 
+As we all know, computers tend to start counting from zero. This is not natural for humans. Let's say that we have a table that represents bullet list elements, where each one has it's ordinal numer. When we start our numbering from one it will be more readable for no-technical persons and improve readability of our scenarios. But we have to map these numbers with appropriate indexes of our collection holding this elements in our code. We can implement a number normalizer to handle it. Example: 
 
 ```java
 @When("^I click \"([^\"]*)\" bullet in a product's options bullet list $")
@@ -244,11 +244,11 @@ public class NumberNormalizer extends Transformer<Integer> {
 ```
 
 
-These are only two use cases to show you some examples for using Cucumer's _@Transform_ annotation. It can be used in a lot of other use cases though. Bear in mind that readibility of your scenarios is really important, and Transformers can be really helpful here.
+These are only two use cases to show you some examples for using Cucumber's _@Transform_ annotation. It can be used in a lot of other use cases though. Bear in mind that readability of your scenarios is really important, and Transformers can be really helpful here.
 
 ## Use expected conditions
 
-When your page makes an AJAX requests or has some animation you should use _ExpectedConditions_ to wait for them. For example, when clicking on some header on the page, you can wait until page url will contain it after hash. 
+When your page makes an AJAX requests or has some animation you should use _ExpectedConditions_ to wait for them. For example, when clicking on some header on the page, you can wait until page URL will contain it after hash. 
 
 ```java
 import com.cognifide.qa.bb.utils.WebElementUtils;
@@ -271,7 +271,7 @@ Whenever making assertions in your tests - add a proper comment. When something 
 
 ## Avoid boolean assertions
 
-What's wrong with boolean assetions? When making a boolean assertion on some object we can loose the information about the difference between them. For example:
+What's wrong with boolean assertions? When making a boolean assertion on some object we can loose the information about the difference between them. For example:
 
 ```java
 @Then("^Search result header is \"([^\"]*)\" in Example Product Page$")
@@ -280,4 +280,4 @@ What's wrong with boolean assetions? When making a boolean assertion on some obj
     exampleProductPage.isSearchResultTitleEquals(title), is(true));
  }
 ```
-When this assertion fails, we only get information that assertion should return _true_ but it returned _false_. It is better to write assertion in a way that will show you the expected value and the actual value present instead of returing logical result only.
+When this assertion fails, we only get information that assertion should return _true_ but it returned _false_. It is better to write assertion in a way that will show you the expected value and the actual value present instead of returning logical result only.
