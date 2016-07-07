@@ -206,7 +206,7 @@ There is also special place for hooks (com.hello.world.hooks) - actions to be ex
 ```
 
 ## Running sample AEM test cases
-Instruction is the same regardless project archetype:
+Instruction is the same regardless of a project archetype:
 1. Edit _/src/main/config/integration/instances.properties_ and provide your AEM instance details,
 2. Edit _/src/main/config/common/webdriver.properties_ and provide your browser details,
 3. Execute following command from the command line:
