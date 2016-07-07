@@ -4,7 +4,7 @@ Bobcat provides few utility classes that support operations directly on JCR - th
 
 ##How to start?
 Inject jcr util for AEM instance:
-```
+```java
   @Inject
   private JcrAuthorUtils jcrAuthorUtils;
 ```

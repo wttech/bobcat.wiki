@@ -18,7 +18,7 @@ proxy.enabled=true
 ```
 
 Install TrafficModule in GuiceModule
-```
+```java
 install(new TrafficModule());
 ```
 
