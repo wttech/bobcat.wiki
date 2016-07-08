@@ -87,7 +87,7 @@ Feature: Login
     Then Authorization error message should appear
 ```
 
-As we can see, we have two Cucumber Tags defined here:, _@serviceLogin_ which is on the Feature level and _@loginFailScenario_ which is placed on Scenario level. Now we can us it in our Test Runner to configure tags we want to run.
+As we can see, we have two Cucumber Tags defined here: _@serviceLogin_ which is on the Feature level and _@loginFailScenario_ which is placed on Scenario level. Now we can us it in our Test Runner to configure tags we want to run.
 
 ```java
 import com.cognifide.qa.bb.cumber.Bobcumber;
@@ -106,7 +106,7 @@ public class ExampleTest {
 }
 ```
 
-This code snippet tells the Test Runner that each item annotated with _@serviceLogin_ should be run. If we want to run only one scenario with login fail, we could provide here _@loginFailScenario_ - then only this scenario will be executed. We could also annotate things with marker annotation such as _@disabled_. Then in our runner it should be prepended with "~" sign. This tells the runner to skip executions of elements tagged with _@disabled_ annotation. Example:
+This code snippet tells the Test Runner that each item annotated with _@serviceLogin_ should be run. If we want to run only one scenario with login fail, we can provide _@loginFailScenario_ here - then only this scenario will be executed. We could also annotate things with marker annotation such as _@disabled_. Then in our runner it should be prepended with "~" sign. This tells the runner to skip executions of elements tagged with _@disabled_ annotation. Example:
 
 ```gherkin
 @serviceLogin
@@ -189,7 +189,7 @@ Scenario step implementation:
 
  > Ok, but putting some property keys in the scenario steps reduces it's readability and introduces some technical aspects which are not wanted here...
 
-That's of course true and you can use Cucumber's _@Transform_ annotation and implement your _PropertyTransformer_ to get rid of technicals. 
+That's of course true and you can use Cucumber's _@Transform_ annotation and implement your _PropertyTransformer_ to get rid of technical stuff.
 
 Example implementation of Property Transformer:
 
@@ -222,18 +222,17 @@ And I am on Example Product page
 The Property Transformer will transform the "Example Product" string into _example.product_ key by trimming, lowercasing and replacing spaces with periods from the parameter string variable. It can improve scenarios readability a lot!
 
 
-
 ### Using transformers as normalizers
-As we all know, computers tend to start counting from zero. This is not natural for humans. Let's say that we have a table that represents bullet list elements, where each one has it's ordinal numer. When we start our numbering from one it will be more readable for no-technical persons and improve readability of our scenarios. But we have to map these numbers with appropriate indexes of our collection holding this elements in our code. We can implement a number normalizer to handle it. Example: 
+As we all know, computers tend to start counting from zero. This is not natural for humans. Let's say that we have a table that represents bullet list elements, where each one has it's ordinal number. When we start our numbering from one it will be more readable for no-technical people and improve readability of our scenarios. But we have to map these numbers with appropriate indexes of our collection, holding this elements in our code. We can implement a number normalizer to handle it. Example: 
 
 ```java
 @When("^I click \"([^\"]*)\" bullet in a product's options bullet list $")
  public void I_click_bullet_in_carousel(@Transform(NumberNormalizer.class) int bulletNumber) {
   productPage.clickBullet(bulletNumber);
-  assertThat(productPage.isBulletActive(bulletNumber), is(true));
+  assertThat("Bullet is not active", productPage.isBulletActive(bulletNumber), is(true));
  }
 ```
-Where our NumberNormalizer can look like this:
+Where our NumberNormalizer may look like this:
 
 ```java
 public class NumberNormalizer extends Transformer<Integer> {
@@ -243,12 +242,11 @@ public class NumberNormalizer extends Transformer<Integer> {
 }
 ```
 
-
 These are only two use cases to show you some examples for using Cucumber's _@Transform_ annotation. It can be used in a lot of other use cases though. Bear in mind that readability of your scenarios is really important, and Transformers can be really helpful here.
 
 ## Use expected conditions
 
-When your page makes an AJAX requests or has some animation you should use _ExpectedConditions_ to wait for them. For example, when clicking on some header on the page, you can wait until page URL will contain it after hash. 
+When your page makes an AJAX requests or has some animation you should use _ExpectedConditions_ to wait for them. For example, when clicking on some header on the page, you can wait until page URL contains a _#_ sign. 
 
 ```java
 import com.cognifide.qa.bb.utils.WebElementUtils;
@@ -258,18 +256,18 @@ import com.cognifide.qa.bb.expectedconditions.UrlExpectedConditions
 	private WebElementUtils webElementUtils;
   ...
 	@When("^I click \"([^\"]*)\" product header, the page scrolls to the clicked section$")
-	 public void I_click_bullet_in_carousel(String headerName) {
+	 public void I_click_product_header_page_scrolls(String headerName) {
 	  productPage.clickHeader(headerName);
-	  boolean result = webElementUtils.isConditionMet(UrlExpectedConditions.pageUrlContains(PRODUCT_HEADER_HASH), Timeouts.MEDIUM);
+	  boolean result = webElementUtils.isConditionMet(UrlExpectedConditions.pageUrlContains("#"), 5);
 	  ...
 	 }
 ```
 
 ## Put comments in your assertions
 
-Whenever making assertions in your tests - add a proper comment. When something goes wrong it can give you readable advice what failed. It is beeter than analyzing an assertion exception stacktrace.
+Whenever making assertions in your tests - add a proper comment. When something goes wrong it can give you a readable advice what failed. It is better than analyzing an assertion exception stacktrace.
 
-## Avoid boolean assertions
+## Avoid boolean assertions if possible
 
 What's wrong with boolean assertions? When making a boolean assertion on some object we can loose the information about the difference between them. For example:
 
