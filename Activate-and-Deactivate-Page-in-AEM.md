@@ -19,7 +19,7 @@ Now - let's create a method which will be creating our page:
 ...
  private void createPage() {
     if (!siteAdminPage.isPagePresent(CREATED_PAGE_TITLE)) {
-      page.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
+      siteAdminPage.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
     }
     assertTrue(siteAdminPage.isPagePresent(CREATED_PAGE_TITLE));
     assertTrue(siteAdminPage.isTemplateOnTheList(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE));
@@ -119,7 +119,7 @@ Now let's test a case in which we will be scheduling page activation and deactiv
 ``` 
 Let's take a closer look at this method:
 
-`page.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");`
+`siteAdminPage.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");`
 This line is scheduling page activation by clicking _Activate Later_ button and providing date and time as shown at the following image:
 
 ![SiteAdminGridRow of example page](./assets/activate-later.png)
@@ -207,7 +207,7 @@ public class SiteAdminTest {
   public void shouldActivatePageLater() {
     createPage();
     siteAdminPage.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
-    SiteAdminGridRow createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    SiteAdminGridRow createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getPageStatusToolTip(),
         containsString(PageStatus.SCHEDULED_ACTIVATION.getStatusCss()));
   }
