@@ -26,7 +26,7 @@ Now - let's create a method which will be creating our page:
     reportEntryLogger.info("test page created");
   }
 ```
-This method will use the Site Admin page to creeate our test page if it doesn't already exist . But wait - how to open the Site Admin page? We can use `@Before` annotation:
+This method will use the Site Admin page to create our test page if it doesn't already exist . But wait - how to open the Site Admin page? We can use `@Before` annotation:
 
 ```java
   private static final String BASE_PARENT_URL = "/content/geometrixx-media/en/entertainment";
@@ -38,26 +38,15 @@ This method will use the Site Admin page to creeate our test page if it doesn't 
   }
 ```
 
-This tells Bobcat that before each test it should login to the AEM with author credentials and open some base page in the site admin page's context. Now - let's implement a method that will be creating our test page:
-
-```java
-private void createPage() {
-    if (!page.isPagePresent(CREATED_PAGE_TITLE)) {
-      page.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
-    }
-    assertTrue(page.isPagePresent(CREATED_PAGE_TITLE));
-    assertTrue(page.isTemplateOnTheList(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE));
-    reportEntryLogger.info("test page created");
-  }
-```
+This tells Bobcat that before each test it should login to the AEM with author credentials and open some base page in the site admin page's context.
 
 Please bear in mind that your test suite should left the environment intact after testing. So - when we are creating a test page for testing we should delete it after test. `@After` annotation can be useful here:
 
 ```java
  private void removePage(String parentPath, String pageTitle) {
-    page.open(parentPath);
-    if (page.isPagePresent(pageTitle)) {
-      page.deletePage(pageTitle);
+    siteAdminPage.open(parentPath);
+    if (siteAdminPage.isPagePresent(pageTitle)) {
+      siteAdminPage.deletePage(pageTitle);
     }
   }
 
@@ -77,12 +66,12 @@ When the test page is not present, method `createNewPage` will create a page of 
     SiteAdminGridRow createdPageGridRow;
     createPage();
 
-    page.activatePage(CREATED_PAGE_TITLE);
-    createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.activatePage(CREATED_PAGE_TITLE);
+    createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getActivationStatus(), is(ActivationStatus.ACTIVATED));
 
-    page.deactivatePage(CREATED_PAGE_TITLE);
-    createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.deactivatePage(CREATED_PAGE_TITLE);
+    createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getActivationStatus(), is(ActivationStatus.DEACTIVATED));
   }
 ```
@@ -97,8 +86,8 @@ At first we are defining our SiteAdminGridRow variable which will be used to man
 
 
 ```java
-  page.activatePage(CREATED_PAGE_TITLE);
-  createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+  siteAdminPage.activatePage(CREATED_PAGE_TITLE);
+  createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
   assertThat(createdPageGridRow.getActivationStatus(), is(ActivationStatus.ACTIVATED));
 ```
 
@@ -122,8 +111,8 @@ Now let's test a case in which we will be scheduling page activation and deactiv
   @Test
   public void shouldActivatePageLater() {
     createPage();
-    page.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
-    SiteAdminGridRow createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
+    SiteAdminGridRow createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getPageStatusToolTip(),
         containsString(PageStatus.SCHEDULED_ACTIVATION.getStatusCss()));
   }
@@ -145,8 +134,8 @@ The test case for scheduling page deactviation looks similar:
   @Test
   public void shouldDeactivatePageLater() {
     createPage();
-    page.deactivatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
-    SiteAdminGridRow createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.deactivatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
+    SiteAdminGridRow createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getPageStatusToolTip(),
             containsString(PageStatus.SCHEDULED_DEACTIVATION.getStatusCss()));
   }
@@ -192,12 +181,12 @@ public class SiteAdminTest {
   private AemLogin aemLogin;
 
   @Inject
-  private SiteAdminPage page;
+  private SiteAdminPage siteAdminPage;
 
   @Before
   public void openSiteadminPage() {
     aemLogin.authorLogin();
-    page.open(BASE_PARENT_URL);
+    siteAdminPage.open(BASE_PARENT_URL);
   }
 
   @Test
@@ -205,19 +194,19 @@ public class SiteAdminTest {
     SiteAdminGridRow createdPageGridRow;
     createPage();
 
-    page.activatePage(CREATED_PAGE_TITLE);
-    createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.activatePage(CREATED_PAGE_TITLE);
+    createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getActivationStatus(), is(ActivationStatus.ACTIVATED));
 
-    page.deactivatePage(CREATED_PAGE_TITLE);
-    createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.deactivatePage(CREATED_PAGE_TITLE);
+    createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getActivationStatus(), is(ActivationStatus.DEACTIVATED));
   }
 
   @Test
   public void shouldActivatePageLater() {
     createPage();
-    page.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
+    siteAdminPage.activatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
     SiteAdminGridRow createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getPageStatusToolTip(),
         containsString(PageStatus.SCHEDULED_ACTIVATION.getStatusCss()));
@@ -226,25 +215,25 @@ public class SiteAdminTest {
   @Test
   public void shouldDeactivatePageLater() {
     createPage();
-    page.deactivatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
-    SiteAdminGridRow createdPageGridRow = page.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
+    siteAdminPage.deactivatePageLater(CREATED_PAGE_TITLE, "21/06/16", "10:12 AM");
+    SiteAdminGridRow createdPageGridRow = siteAdminPage.getGrid().selectPageByTitle(CREATED_PAGE_TITLE);
     assertThat(createdPageGridRow.getPageStatusToolTip(),
             containsString(PageStatus.SCHEDULED_DEACTIVATION.getStatusCss()));
   }
 
   private void removePage(String parentPath, String pageTitle) {
-    page.open(parentPath);
-    if (page.isPagePresent(pageTitle)) {
-      page.deletePage(pageTitle);
+    siteAdminPage.open(parentPath);
+    if (siteAdminPage.isPagePresent(pageTitle)) {
+      siteAdminPage.deletePage(pageTitle);
     }
   }
 
   private void createPage() {
-    if (!page.isPagePresent(CREATED_PAGE_TITLE)) {
-      page.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
+    if (!siteAdminPage.isPagePresent(CREATED_PAGE_TITLE)) {
+      siteAdminPage.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
     }
-    assertTrue(page.isPagePresent(CREATED_PAGE_TITLE));
-    assertTrue(page.isTemplateOnTheList(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE));
+    assertTrue(siteAdminPage.isPagePresent(CREATED_PAGE_TITLE));
+    assertTrue(siteAdminPage.isTemplateOnTheList(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE));
     reportEntryLogger.info("test page created");
   }
 
