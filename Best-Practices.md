@@ -1,10 +1,10 @@
 # Best practices
 
-As in each framework, things in Bobcat also can be done in multiple ways. This page will guide you about most common mistakes and tell you how to create good, readable and reliable tests. 
+As in each framework, things in Bobcat also can be done in many ways. This page will guide you about most common mistakes and tell you how to develop good, readable and reliable tests. 
 
 ## Do not write assertions inside page objects
 
-This is not proper way to indicate wheter some test case should pass or not as it's not page object's responsibility. Page object should describe only a contract between a user and the page. It should be a tool to control it and to use it. When we are talking about test cases and generally about testing we should base on _Gherkin features_. Gherkin feature is a file that describes a functionality to be tested. Features consist of one or more scenarios. Each scenario has it's steps which can pass or fail. Each step is backed up by it's implementation that we should create. Let's take a look at the example. The following scenario is checking if the user is getting error message after providing wrong credentials: 
+This is not proper way to indicate whether some test case should pass or not as it's not page object's responsibility. Page object should describe only a contract between a user and the page. It should be a tool to control it and to use it. When we are talking about test cases and generally about testing we should base on _Gherkin features_. Gherkin feature is a file that describes a functionality to be tested. Features consist of one or more scenarios. Each scenario has it's steps which can pass or fail. Each step is backed up by it's implementation that we should create. Let's take a look at the example. The following scenario is checking if the user is getting error message after providing wrong credentials: 
 ```gherkin
 @serviceLogin
 Feature: Login
