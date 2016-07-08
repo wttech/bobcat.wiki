@@ -163,6 +163,7 @@ import com.cognifide.qa.bb.aem.ui.wcm.constants.ActivationStatus;
 import com.cognifide.qa.bb.aem.ui.wcm.elements.SiteAdminGridRow;
 import com.cognifide.qa.bb.junit.Modules;
 import com.cognifide.qa.bb.junit.TestRunner;
+import com.cognifide.qa.bb.logging.ReportEntryLogger;
 import com.google.inject.Inject;
 
 
@@ -182,6 +183,9 @@ public class SiteAdminTest {
 
   @Inject
   private SiteAdminPage siteAdminPage;
+
+  @Inject
+  private ReportEntryLogger reportEntryLogger;
 
   @Before
   public void openSiteadminPage() {
