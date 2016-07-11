@@ -10,16 +10,10 @@
 
 ***
 ### AEM Related Features
-
-1. [[Siteadmin|AemCreatePage]]
-* Authoring support (Classic)
+ 
+1. Authoring support (Classic)
+  * [[Siteadmin|AemCreatePage]]
   * [[Adding component|AEMAddComponent]]
   * [[Edit component|AEMEditComponent]]
   * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
 * [[Jcr Support|JcrSupport]]
-
-
-
-
-
-
