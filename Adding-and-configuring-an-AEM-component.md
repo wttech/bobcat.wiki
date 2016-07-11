@@ -13,7 +13,7 @@ import com.cognifide.qa.bb.aem.ui.parsys.AemParsys;
 	private AemParsys topParsys;
 
 ```
-The parsys is being found using xpath query where css class whhich we found before is provided. After defining a getter for this field, we are able to access it from our test classes. Let's create a test class now:
+The parsys is being found using xpath query where css class which we found before is provided. After defining a getter for this field, we are able to access it from our test classes. Let's create a test class now:
 
 ```java
 package com.example.test.summer;
@@ -58,7 +58,7 @@ public class AddComponentTest {
 
 ```
 
-We've created `@Before` and `@After` annotated methods here. In the `openBlockbusterHitsPage()` method, we are logging in to the AEM, opening the Summer Blockbuster Hits Page. The following line is responsiblr for waiting until the page fully renders to be sure that our parys is visible:
+We've created `@Before` and `@After` annotated methods here. In the `openBlockbusterHitsPage()` method, we are logging in to the AEM, opening the Summer Blockbuster Hits Page. The following line is responsible for waiting until the page fully renders to be sure that our parsys is visible:
 ```java
 assertTrue(summerBlockbusterHitsPage.isDisplayed());
 ```
