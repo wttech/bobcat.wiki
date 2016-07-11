@@ -366,3 +366,79 @@ Feature: As a user I want to search for query on wikipedia page
     Then definition page with header "\"Hello, World!\" program" is displayed
 
 ```
+
+#### Steps implementation
+
+Now it's time to generate define each step in the code. For more information about steps generation see [Best Practices](Best-Practices). 
+Create WikipediaSteps class in _com.hello.world.steps_ package.
+
+```java
+package com.hello.world.steps;
+
+import static org.hamcrest.MatcherAssert.assertThat;
+import static org.hamcrest.core.Is.is;
+
+import com.google.inject.Inject;
+import com.hello.world.pageobjects.wikipedia.DefinitionPage;
+import com.hello.world.pageobjects.wikipedia.HomePage;
+
+import cucumber.api.java.en.Given;
+import cucumber.api.java.en.Then;
+import cucumber.api.java.en.When;
+
+public class WikipediaSteps {
+
+  @Inject
+  private HomePage homePage;
+
+  @Inject
+  private DefinitionPage definitionPage;
+
+  @Given("^I open wikipedia homepage$")
+  public void iOpenWikipediaHomepage() {
+    homePage.open();
+  }
+
+  @When("^I search for \"([^\"]*)\" query$")
+  public void iSearchForQuery(String query) {
+    homePage.getSearchComponent().searchForQuery(query);
+  }
+
+  @Then("^following page header is displayed:$")
+  public void followingPageHeaderIsDisplayed(String headerText) {
+    assertThat("Definition page for " + headerText + " is not displayed",
+            definitionPage.getHeading(), is(headerText));
+  }
+}
+```
+
+#### Executing scenarios
+
+There is only one thing that is missing - test runner:
+
+```java
+package com.hello.world;
+
+import org.junit.runner.RunWith;
+
+import cucumber.api.CucumberOptions;
+import cucumber.api.junit.Cucumber;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(
+    features = "src/main/features/",
+    plugin = {"pretty", "html:target/cucumber-html-report/example",
+        "json:target/example.json"},
+    tags = {"@hello-world"},
+    glue = "com.hello.world"
+)
+public class WikipediaTest {
+  // This class is empty on  purpose - it's only a runner for cucumber tests.
+}
+```
+
+Now you're ready to roll - just execute following command from the command line!
+
+```
+mvn clean test -Dtest=WikipediaTest -Pintegration
+```
