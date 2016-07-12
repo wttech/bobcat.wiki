@@ -58,22 +58,23 @@ assertTrue(summerBlockbusterHitsPage.isDisplayed());
 ```
 After that we should clear the parsys as it should be always empty. The `cleanUp()` methods is clearing the parsys after test as well. Let's create out test scenario implementation now:
 ```java
-	@Test
-	public void testAddingAndEditingSectionHeader() {
-		SectionHeaderComponent sectionHeaderComponent = parsys.insertComponent(SectionHeaderComponent.class);
-		AemDialog dialog = sectionHeaderComponent.getDialog();
-		dialog.open();
-		AemTextField title = sectionHeaderComponent.getHeaderText();
-		title.setValue(TEST_VALUE);
-		dialog.ok();
+@Test
+public void testAddingAndEditingSectionHeader() {
+	SectionHeaderComponent sectionHeaderComponent = parsys.insertComponent(SectionHeaderComponent.class);
+	AemDialog dialog = sectionHeaderComponent.getDialog();
+	dialog.open();
+	AemTextField title = sectionHeaderComponent.getHeaderText();
+	title.setValue(TEST_VALUE);
+	dialog.ok();
 
-		//wait until page reloads after modifying the component
-		assertTrue(summerBlockbusterHitsPage.isDisplayed());
-		sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
+	//wait until page reloads after modifying the component
+	assertTrue(summerBlockbusterHitsPage.isDisplayed());
+	sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
 
-		assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
-	}
+	assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
+}
 ```
+
 In the first line we are inserting the Section Header Component into our parsys. Class of this component has the following annotation:
 ```java
 @AemComponent(cssClassName = "section-header", group = "Geometrixx Media", name = "Section Header")
