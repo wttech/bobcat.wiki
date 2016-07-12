@@ -6,7 +6,7 @@
   * [[Page Object|PageObject]]
   * [[Explicit Waits|Explicit-Waits]]
   * [[Actions|Bobcat-Actions]]
-  * [[Drag and drop|DragAndDrop]]
+  * [[Drag and drop|Drag-And-Drop]]
   * [[Working with frames|Frames]]
 * Cucumber enhancements
   * [[Sharing information between steps|ScenarioContext]]
