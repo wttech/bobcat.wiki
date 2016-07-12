@@ -125,7 +125,7 @@ So this simple line in our test method is checking whether our component shows w
 ```java
 assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
 ```
-And this is it! We've written a simple test case which is checking whether adding and configuring is working properly. The entire code can be found before:
+And this is it! We've written a simple test case which is checking whether adding and configuring is working properly. The entire code can be found below:
 ```java
 package com.cognifide.test.summer;
 
