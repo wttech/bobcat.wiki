@@ -16,7 +16,7 @@ Simply by using test runners and turning reporting on (with a single property) y
 Logging rule associated with the runners creates entries for test start, test end, tests result and all web driver events.
 If a test fails, the rule automatically creates a screenshot entry and attaches it to the log.
 
-***Currently Bobcat's reporting framework is separate from Cucumber Reports.***
+**Currently Bobcat's reporting framework is separate from Cucumber Reports.**
 
 ## Properties
 Property file `report.properties` contains two properties that control behavior of the reporting framework:
@@ -124,7 +124,7 @@ public class CqSidekickTest {
 }
 ```
 
-***There is one assertion that is not hard, `softAssert`. If `softAssert` fails, framework will create an error log entry, mark the test as failed and the test execution will continue.***
+**There is one assertion that is not hard, `softAssert`. If `softAssert` fails, framework will create an error log entry, mark the test as failed and the test execution will continue.**
 
 ## Subreports
 
