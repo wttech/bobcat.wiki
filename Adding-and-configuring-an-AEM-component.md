@@ -108,13 +108,13 @@ sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.c
 The last thing in this test case is an assertion - we are comparing the component's displayed value with our expected value. The `SectionHeaderComponent` has the following field defined
 
 ```java
-	@FindBy(xpath = "./*/span")
-	private WebElement sectionText;
-	...
+@FindBy(xpath = "./*/span")
+private WebElement sectionText;
+...
 
-	public String getText() {
-		return sectionText.getText();
-	}
+public String getText() {
+	return sectionText.getText();
+}
 ```
 
 It holds the value of span element contained by this component. This is the element where our header text value is present
