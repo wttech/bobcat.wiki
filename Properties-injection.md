@@ -35,7 +35,7 @@ public class TestEventCollector implements TestReportElement {
 Example use of the Properties is in `SimpleReporter` (which is one the implementations of the Reporter available in Bobcat):
 
 ```java
-   @Override
+    @Override
     public void properties(Properties properties) {
     setStream();
     stream.println("Properties:");
