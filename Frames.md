@@ -69,12 +69,12 @@ public class OtherPageObject {
 
 ## Frame path
 
-If one frame is embedded into another, you may specify a full path to the desired frame. Let's assume that you have an <iframe name="outer-frame"> and inside it you have <iframe name="nested">. You may access the nested frame using following path: /outer-frame/nested.
+If one frame is embedded into another, you may specify a full path to the desired frame. Let's assume that you have an <iframe name="outer-frame"> and inside it you have `<iframe name="nested">`. You may access the nested frame using following path: `/outer-frame/nested`.
 Other examples:
-* / - this is the default content (main window),
-* /frame123 - frame named frame123 placed inside the default content,
-* /$0 - first frame in the default content ($1 will be the second, etc.)
-* /outer-frame/nested/$1 - second frame inside the nested inside the outer-frame.
+* `/` - this is the default content (main window),
+* `/frame123` - frame named frame123 placed inside the default content,
+* `/$0` - first frame in the default content ($1 will be the second, etc.)
+* `/outer-frame/nested/$1` - second frame inside the nested inside the outer-frame.
 
 
 ## Inheritance
