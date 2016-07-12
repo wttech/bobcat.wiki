@@ -1,0 +1,59 @@
+# Drag and drop
+
+Selenium offer easy to use dragAndDrop functionality:
+
+```java
+WebElement element = driver.findElement(By.name("source"));
+WebElement target = driver.findElement(By.name("target"));
+(new Actions(driver)).dragAndDrop(element, target).perform();
+```
+
+However this solution do not work in every case. The preferred way in Bobcat to perform drag and drop is to use of Draggable and Droppable.
+ 
+Once you acquire Dragabble element you can either move and drop it by offset or drop to Droppable element. You can get this object by using DragAndDropFactory:
+
+```java
+@PageObject
+@Frame('$cq')
+public class ComponentWithDraggableArea {
+ 
+    @FindBy(css=".draggable-area")
+    private WebElement draggableArea;
+ 
+    @CurrentFrame
+    private FramePath framePath;
+ 
+    @Inject
+    private DragAndDropFactory factory;
+ 
+    public Draggable getMyDraggable() {
+        return factory.createDraggable(draggableArea, framePath);
+    }
+}
+```
+
+Later on you can drop this element to Droppable. You can get Droppable object in similar way as Draggable object (by converting WebElement using DragAndDropFactory):
+
+```java
+@PageObject
+@Frame('another-frame')
+public class ComponentWithDroppableArea {
+ 
+    @FindBy(css=".droppable-area")
+    private WebElement dropArea;
+ 
+    @Inject
+    private DragAndDropFactory factory;
+ 
+    @CurrentFrame
+    private FramePath framePath;
+ 
+    public void drop(Draggable draggable) {
+        Droppable dropabble = factory.createDroppable(dropArea, framePath);
+        element.dropTo(dropabble);
+    }
+}
+```
+
+As you can see to convert any element WebElement to Draggable or Droppable you have to pass framePath parameter, in this way dragAndDrop functionality perform necessary frame switches during dragging and dropping by itself (DragAndDrop works also when dragging element from different frame).
+
