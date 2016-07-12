@@ -23,7 +23,7 @@
 ### AEM Related Features
  
 1. Authoring tutorial - Classic
-  * [[How to login into AEM|AEMLogin]]
+  * [[How to login into AEM|AEM-Login]]
   * [[Adding new page|AemCreatePage]]
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
   * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
