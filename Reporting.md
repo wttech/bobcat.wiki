@@ -76,7 +76,7 @@ long end = System.currentTimeMillis();
 logger.event("checkingPresence", "By css (.my.custom.locator)", end - start);
 ```
 
-***Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.***
+Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.
 
 ### Bobcat assertions
 
@@ -123,7 +123,7 @@ public class CqSidekickTest {
 }
 ```
 
-*There is one assertion that is not hard, `softAssert`. If `softAssert` fails, framework will create an error log entry, mark the test as failed and the test execution will continue.*
+***There is one assertion that is not hard, `softAssert`. If `softAssert` fails, framework will create an error log entry, mark the test as failed and the test execution will continue.***
 
 ## Subreports
 
