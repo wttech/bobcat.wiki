@@ -81,6 +81,7 @@ In the first line we are inserting the Section Header Component into our parsys.
 ```
 It provides information where the component is located in the sidekick so Bobcat can select appropriate component group and select component to insert we want.
 ![Section Header component in the sidekick](./assets/sidekick.png)
+
 Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window:
 ```java
 AemDialog dialog = sectionHeaderComponent.getDialog();
