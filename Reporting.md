@@ -3,6 +3,7 @@ Reporter is a utility that turns the immaterial log representation into a visibl
 Currently there are 4 reporters available: 
 * html, json, simple – reporters that dump logs to a file (simple uses a plain text file),
 * stdout – reporter that uses the same formatting as "simple" but report is displayed in system standard output (aka console).
+
 You can use multiple reporters or no reporters at all. To configure reporters set property "bobcat.report.reporter":
 
 ```properties
