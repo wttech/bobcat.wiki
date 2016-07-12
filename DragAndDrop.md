@@ -10,7 +10,7 @@ WebElement target = driver.findElement(By.name("target"));
 
 However this solution do not work in every case. The preferred way in Bobcat to perform drag and drop is to use of Draggable and Droppable.
  
-Once you acquire Dragabble element you can either move and drop it by offset or drop to Droppable element. You can get Dragabble object by using DragAndDropFactory:
+Once you acquire Draggable element you can either move and drop it by offset or drop to Droppable element. You can get Draggable object by using DragAndDropFactory:
 
 ```java
 @PageObject
