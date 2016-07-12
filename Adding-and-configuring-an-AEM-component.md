@@ -83,7 +83,7 @@ It provides information where the component is located in the sidekick so Bobcat
 
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
-The `cssClassName` property is helpful during component presence verification. Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window:
+The `cssClassName` property is helpful during component presence verification. Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window first:
 ```java
 AemDialog dialog = sectionHeaderComponent.getDialog();
 dialog.open();
