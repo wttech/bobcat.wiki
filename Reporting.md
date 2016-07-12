@@ -14,7 +14,8 @@ Simply by using test runners and turning reporting on (with a single property) y
  
 Logging rule associated with the runners creates entries for test start, test end, tests result and all web driver events.
 If a test fails, the rule automatically creates a screenshot entry and attaches it to the log.
-*Currently Bobcat's reporting framework is separate from Cucumber Reports.*
+
+***Currently Bobcat's reporting framework is separate from Cucumber Reports.***
 
 ## Properties
 Property file `report.properties` contains two properties that control behavior of the reporting framework:
@@ -25,8 +26,8 @@ Property file `report.properties` contains two properties that control behavior 
 
 Following logging utilities are available:
 * Logger – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
-* BobcatAssertions – a set of basic assertions that automatically create log entries in case of failure/success,
-* @Subreport annotation + associated interceptor.
+* `BobcatAssertions` – a set of basic assertions that automatically create log entries in case of failure/success,
+* `@Subreport` annotation + associated interceptor.
 
 These utilities create log entries and store them in a in-memory collection. When reported is used, these entries are present in the report.
 Logging sub-module contains two additional loggers that listen to web driver events and proxy events. They are always turned on.
@@ -75,7 +76,7 @@ long end = System.currentTimeMillis();
 logger.event("checkingPresence", "By css (.my.custom.locator)", end - start);
 ```
 
-*Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.*
+***Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.***
 
 ### Bobcat assertions
 
