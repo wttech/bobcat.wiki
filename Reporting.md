@@ -169,4 +169,4 @@ Please notice that:
 ## Example HTML report
 Below you can find out how the exaple HTML test report looks like:
 
-[Report](./assets/report.png)
+![Report](./assets/report.png)
