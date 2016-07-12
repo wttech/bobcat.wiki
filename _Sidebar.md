@@ -5,15 +5,33 @@
   * [[WebDriver|WebDriver]]
   * [[Page Object|PageObject]]
   * [[Explicit Waits|Explicit-Waits]]
+  * [[Actions|BobcatActions]]
+  * [[Drag and drop|DragAndDrop]]
+  * [[Working with frames|Frames]]
+* Cucumber enhancements
+  * [[Sharing information between steps|ScenarioContext]]
 * [[Traffic analyzer|TrafficAnalyzer]]
 * [[Email support|EmailGuide]]
 
 ***
 ### AEM Related Features
  
-1. Authoring support (Classic)
-  * [[Siteadmin|AemCreatePage]]
-  * [[Adding component|AEMAddComponent]]
-  * [[Edit component|AEMEditComponent]]
+1. Authoring tutorial - Classic
+  * [[How to login into AEM|AEMLogin]]
+  * [[Adding new page|AemCreatePage]]
+  * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
   * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
+* AEM Classic Authoring Advanced usage
+  * [[working with author pages]]
+    * [[author helper]]
+  * [[working publish pages]]
+  * advanced component interactions
+     * [[field with no label]]
+     * [[lists and field sets]]
+     * [[rich text]]
+  * [[context menu]]
+  * [[content tree]]
+  * [[content finder]]
+  * [[how to store component configurations]]
+* [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
