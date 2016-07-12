@@ -79,7 +79,7 @@ In the first line we are inserting the Section Header Component into our parsys.
 ```java
 @AemComponent(cssClassName = "section-header", group = "Geometrixx Media", name = "Section Header")
 ```
-It provides information where the component is located in the sidekick so Bobcat can select appropriate component group and select component to insert we want.
+It provides information where the component is located in the sidekick so Bobcat can select appropriate component group and component itself to insert it.
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
 The `cssClassName` property is helpful during component presence verification. Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window:
