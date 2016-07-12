@@ -4,20 +4,20 @@
 
 You can use Appium tool alongside Bobcat to run your tests on Android mobile devices (real and emulated).
 
-## Scope
+### Scope
 
 Appium supports selenium-compatible mobile browser automation. It allows us to navigate through objects, follow links, fill in forms etc. Mobile browser automation does not support touch gestures. Currently it can be done only for native Android applications.
 If you want to automate native android applications using touch gestures see this test from appium java-client: https://github.com/appium/java-client/blob/master/src/test/java/io/appium/java_client/android/AndroidGestureTest.java
 
-## Configuration
+### Configuration
 
-### Install and configure Android SDK:
+#### Install and configure Android SDK:
 1. download standalone Android SDK from http://developer.android.com/sdk/index.html
 2. install to a custom location, i.e. C:\android-sdk. You need to choose a folder that does not contain any spaces (like C:\Program Files\...). This could result in "Logcat capture failed: spawn ENOENT" or similar error.
 3. configure ANDROID_HOME environment variable to point to SDK location.
 4. add %ANDROID_HOME%\platform-tools to your system path
 
-### Install appium:
+#### Install appium:
 1. download appium from http://appium.io/
 2. unzip appium to a folder, say c:\appium
 3. start console and navigate to appium folder.
@@ -25,7 +25,7 @@ If you want to automate native android applications using touch gestures see thi
 5. start appium server: "appium start"
 6. appium GUI should appear. Click the launch icon in the top-right to start the server. 
 
-### Install and configure android device:
+#### Install and configure android device:
 
 1. install latest device drivers, for example Samsung's driver for tablets and phones if you are using a samsung device
 2. enable USB debugging in device properties
@@ -33,7 +33,7 @@ If you want to automate native android applications using touch gestures see thi
 4. make sure that the device is visible in android devices list. Run "adb devices" to view the list.
 5. on the device - allow to computer to control the device.
 
-### Configure webdriver properties
+#### Configure webdriver properties
 
 ```properties
 # +++ Appium + Android +++
@@ -51,7 +51,7 @@ webdriver.cap.browserName=Chrome
 Make sure you use proper deviceName as returned by adb devices.
 Bobcat tests should now run mobile device.
 
-## Running tests using Android emulator
+### Running tests using Android emulator
 
 Before you run a test using android emulator you should create an android virtual device profile using the avd tool from Android SDK.
 If you wish to use Chromium browser on your emulated android device you have to fetch latest version from http://commondatastorage.googleapis.com/chromium-browser-continuous/index.html?prefix=Android/ and install it on the emulator using
