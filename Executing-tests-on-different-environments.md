@@ -30,3 +30,6 @@ You can also override properties by passing -D option to maven.
 mvn clean test -Dconfiguration.paths=src/main/experimental-config -Dwebdriver.type=chrome
 ```
 
+Each environment  (e.g. develop, stable, staging) should be supported by separate maven profile.
+
+
