@@ -8,7 +8,7 @@ WebElement target = driver.findElement(By.name("target"));
 (new Actions(driver)).dragAndDrop(element, target).perform();
 ```
 
-However this solution does not work in every case. The preferred way to perform drag and drop in Bobcat is to use of `Draggable` and `Droppable`.
+However this solution does not work in every case - for example when trying to drag and drop some element between frames. The preferred way to do this in Bobcat is to use of `Draggable` and `Droppable`.
  
 Once you acquire `Draggable` element you can either move and drop it by offset or drop to `Droppable` element. You can get `Draggable` object by using `DragAndDropFactory`:
 
