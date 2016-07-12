@@ -1,8 +1,8 @@
 # Reporters
 Reporter is a utility that turns the immaterial log representation into a visible being.
 Currently there are 4 reporters available: 
-html, json, simple – reporters that dump logs to a file (simple uses a plain text file),
-stdout – reporter that uses the same formatting as "simple" but report is displayed in system standard output (aka console).
+* html, json, simple – reporters that dump logs to a file (simple uses a plain text file),
+* stdout – reporter that uses the same formatting as "simple" but report is displayed in system standard output (aka console).
 You can use multiple reporters or no reporters at all. To configure reporters set property "bobcat.report.reporter":
 
 ```properties
@@ -25,7 +25,7 @@ Property file `report.properties` contains two properties that control behavior 
 ## Logging utilities
 
 Following logging utilities are available:
-* Logger – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
+* `Logger` – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
 * `BobcatAssertions` – a set of basic assertions that automatically create log entries in case of failure/success,
 * `@Subreport` annotation + associated interceptor.
 
