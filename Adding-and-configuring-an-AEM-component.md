@@ -2,16 +2,10 @@
 
 This guide will show you how to add an example component, configure it and perform configuration validation using Bobcat. We will use provided `SummerBlockbusterHitsPage` and `SectionHeaderComponent`. So what's our test scenario? We will find our top parsys, insert a Section Header component there, modify default value and check if the provided value is saved and displayed properly. Let's start from finding our parsys into which Bobcat will insert a component. Let's go to `/cf#/content/geometrixx-media/en/entertainment/summer-blockbuster-hits-and-misses.html` page. We can find our parsys there as shown on the image:
 ![Top parsys](./assets/parsys.png)
-As we can see our parsys lays under div element with `cq-placeholder-article-content-par_47article_47par1_47_42` class. We should add this parsys to our Page Object now. In order to do this let's add proper decalration of our parsys in the SummerBlockbusterHitsPage class:
+As we can see our parsys lays under div element with `cq-placeholder-article-content-par_47article_47par1_47_42` class. We should add this parsys to our Page Object now. In order to do this let's add proper declaration of our parsys in the SummerBlockbusterHitsPage class:
 ```java
-import org.openqa.selenium.support.FindBy;
-
-import com.cognifide.qa.bb.aem.ui.parsys.AemParsys;
-...
-
-	@FindBy(xpath = "//div[contains(@class, 'cq-placeholder-article-content-par_47article_47par1_47_42')]/..")
-	private AemParsys topParsys;
-
+@FindBy(xpath = "//div[contains(@class, 'cq-placeholder-article-content-par_47article_47par1_47_42')]/..")
+private AemParsys topParsys;
 ```
 The parsys is being found using xpath query where css class which we found before is provided. After defining a getter for this field, we are able to access it from our test classes. Let's create a test class now:
 
@@ -88,28 +82,28 @@ It provides information where the component is located in the sidekick so Bobcat
 ![Section Header component in the sidekick](./assets/sidekick.png)
 Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window:
 ```java
-	AemDialog dialog = sectionHeaderComponent.getDialog();
-	dialog.open();
+AemDialog dialog = sectionHeaderComponent.getDialog();
+dialog.open();
 ```
 Now we need to access the `Header Text` dialog field and edit it. We can use a `SectionHeaderComponent#getHeaderText()` method. How does it work? In the Section Header Component class, there is a following field defined:
 ```java
-	@DialogField(label = "Header Text")
-	private AemTextField headerText;
+@DialogField(label = "Header Text")
+private AemTextField headerText;
 ```
 
 The `@DialogField` annotation looks for the dialog field with provided label. Please note that dialog window has to be opened when using it.
 ![Section Header component in the sidekick](./assets/dialog.png)
 The next two lines are responsible for providing a test value and saving it:
 ```java
-	title.setValue(TEST_VALUE);
-	dialog.ok();
+title.setValue(TEST_VALUE);
+dialog.ok();
 ```
 When we click OK button on the dialog window, the page is being reloaded. We need to wait until it fully reloads and get our component once again:
 
 ```java
-		//wait until page reloads after modifying the component
-		assertTrue(summerBlockbusterHitsPage.isDisplayed());
-		sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
+//wait until page reloads after modifying the component
+assertTrue(summerBlockbusterHitsPage.isDisplayed());
+sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
 ```
 The last thing in this test case is an assertion - we are comparing the component's displayed value with our expected value. The `SectionHeaderComponent` has the following field defined
 
@@ -127,7 +121,7 @@ It holds the value of span element contained by this component. This is the elem
 ![Section Header component in the sidekick](./assets/span.png)
 So this simple line in our test method is checking whether our component shows what we expect:
 ```java
-	assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
+assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
 ```
 And this is it! We've written a simple test case which is checking whether adding and configuring is working properly. The entire code can be found before:
 ```java
