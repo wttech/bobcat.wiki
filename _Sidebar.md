@@ -38,6 +38,8 @@
   * [[context menu]]
   * [[content tree]]
   * [[content finder]]
+  * [[working with frames]]
+    * [[drag and drop from content finder]]
   * [[how to store component configurations]]
 * [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
