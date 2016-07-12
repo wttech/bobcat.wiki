@@ -2,7 +2,7 @@
 
 The `AemLogin` class enables automatic authorization into AEM, without the need to actually input user login and password.
 `AemLogin` authorizes user in the domain specified by `author.url` property. It's API provides methods for:
-logging in as the default user specified in the instances.properties file (author.login and author.password)
+logging in as the default user specified in the instances.properties file (`author.login` and `author.password`)
 logging in as a custom user by providing login and password in method parameters
 logging out
 To use the feature, simply inject the `AemLogin` into your test class and call `authorLogin()` method in an initialization method before your test.
