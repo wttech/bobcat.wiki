@@ -8,16 +8,16 @@ To enable desired cloud service un-comment related properties and execute tests 
 
 ```properties
 #+++ crossbrowsertesting.com Win8
-webdriver.type = remote
-webdriver.url = http://AUTH:KEY@hub.crossbrowsertesting.com:80/wd/hub
-webdriver.cap.name = Bobcat Mobile Suite
-webdriver.cap.build = 1.1
-webdriver.cap.browser_api_name = FF30
-webdriver.cap.os_api_name = Win8
-webdriver.cap.screen_resolution = 1024x768
-webdriver.cap.record_video = true
-webdriver.cap.record_network = true
-webdriver.cap.record_snapshot = false
+#webdriver.type = remote
+#webdriver.url = http://AUTH:KEY@hub.crossbrowsertesting.com:80/wd/hub
+#webdriver.cap.name = Bobcat Mobile Suite
+#webdriver.cap.build = 1.1
+#webdriver.cap.browser_api_name = FF30
+#webdriver.cap.os_api_name = Win8
+#webdriver.cap.screen_resolution = 1024x768
+#webdriver.cap.record_video = true
+#webdriver.cap.record_network = true
+#webdriver.cap.record_snapshot = false
  
 #+++ browserstack Win8
 #webdriver.type = remote
