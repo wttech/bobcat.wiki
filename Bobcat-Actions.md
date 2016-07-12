@@ -1,6 +1,6 @@
 # Bobcat Actions
 
-Selenium references: https://github.com/SeleniumHQ/selenium/wiki/Advanced-User-Interactions
+Selenium reference: https://github.com/SeleniumHQ/selenium/wiki/Advanced-User-Interactions
 
 Selenium offers Advanced User Interactions API for describing actions a user can perform on a web page. This includes actions such as drag and drop or clicking multiple elements while holding down the Control key.
 Out of the box usage is to create new Actions object:
