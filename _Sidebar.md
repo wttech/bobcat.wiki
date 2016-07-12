@@ -5,7 +5,7 @@
   * [[WebDriver|WebDriver]]
   * [[Page Object|PageObject]]
   * [[Explicit Waits|Explicit-Waits]]
-  * [[Actions|BobcatActions]]
+  * [[Actions|Bobcat-Actions]]
   * [[Drag and drop|DragAndDrop]]
   * [[Working with frames|Frames]]
 * Cucumber enhancements
