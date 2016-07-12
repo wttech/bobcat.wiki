@@ -4,7 +4,7 @@ There are two things that you need to do to run tests in parallel:
 * tell Bobcat in how many threads it should run the tests,
 * provide a test suite that supports multi-threading
 
-# Defining number of threads
+## Defining number of threads
 
 You can use a property to define number of threads. Add the following line to one of your property files:
 ```
