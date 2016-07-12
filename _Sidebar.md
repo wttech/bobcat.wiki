@@ -6,8 +6,8 @@
   * [[Page Object|PageObject]]
   * [[Explicit Waits|Explicit-Waits]]
   * [[Actions|Bobcat-Actions]]
-  * [[Drag and drop|Drag-And-Drop]]
   * [[Working with frames|Frames]]
+      * [[Drag and drop|Drag-And-Drop]]
 * Cucumber enhancements
   * [[Sharing information between steps|ScenarioContext]]
 * [[Traffic analyzer|TrafficAnalyzer]]
@@ -38,7 +38,6 @@
   * [[context menu]]
   * [[content tree]]
   * [[content finder]]
-    * [[drag and drop]]
   * [[how to store component configurations]]
 * [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
