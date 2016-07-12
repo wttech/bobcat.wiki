@@ -102,7 +102,7 @@ public class OtherPageObject {
 
 ## Manual switching
 
-However it's not recommended and should be avoided, there is a possibility of manual switch between frames using FrameSwitcher service. It has two useful methods: `switchTo(String path)` and `switchBack()` that restores the previous frame:
+However it's not recommended and should be avoided, there is a possibility of manual switch between frames using `FrameSwitcher` service. It has two useful methods: `switchTo(String path)` and `switchBack()` that restores the previous frame:
 
 ```java
 @Inject
