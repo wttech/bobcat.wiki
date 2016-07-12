@@ -14,7 +14,7 @@ Once you acquire `Draggable` element you can either move and drop it by offset o
 
 ```java
 @PageObject
-@Frame('$cq')
+@Frame('some-frame')
 public class ComponentWithDraggableArea {
  
     @FindBy(css=".draggable-area")
