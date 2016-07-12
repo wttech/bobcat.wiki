@@ -1,6 +1,6 @@
 # Drag and drop
 
-Selenium offer easy to use dragAndDrop functionality:
+Selenium offer easy to use drag and drop functionality:
 
 ```java
 WebElement element = driver.findElement(By.name("source"));
@@ -10,7 +10,7 @@ WebElement target = driver.findElement(By.name("target"));
 
 However this solution do not work in every case. The preferred way in Bobcat to perform drag and drop is to use of Draggable and Droppable.
  
-Once you acquire Dragabble element you can either move and drop it by offset or drop to Droppable element. You can get this object by using DragAndDropFactory:
+Once you acquire Dragabble element you can either move and drop it by offset or drop to Droppable element. You can get Dragabble object by using DragAndDropFactory:
 
 ```java
 @PageObject
@@ -55,5 +55,5 @@ public class ComponentWithDroppableArea {
 }
 ```
 
-As you can see to convert any element WebElement to Draggable or Droppable you have to pass framePath parameter, in this way dragAndDrop functionality perform necessary frame switches during dragging and dropping by itself (DragAndDrop works also when dragging element from different frame).
+As you can see to convert any element WebElement to Draggable or Droppable you have to pass framePath parameter, in this way drag and drop functionality performs necessary frame switches during dragging and dropping by itself (it works also when dragging element from different frame).
 
