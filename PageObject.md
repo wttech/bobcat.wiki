@@ -47,7 +47,14 @@ public class LoginPage {
 }
 ```
 
+
+In this case we use FindBy annotation in the LoginPage to inject another page object: LoginBox. The FindBy annotations in the LoginBox looks for WebElements inside the div#login-box rather than in the whole page. The div#login-box can be called the LoginBox scope.
+
 ## Nested page objects
+
+Generally it's a good practice and one of basic Object Oriented principals to have classes with limited responsibility. But _FindBy_ annotation and _webdriver.findBy(...)_ method uses global browser scope when seeking for elements. That is why, you may want to narrow scope for locating elements in _PageObject_ class.
+
+### @FindBy
 Sometimes it may happen that HTML structure is too complicated to be represented by one class and it makes sense to split it into multiple classes. Consider a following page:
 ![page object image](assets/pageobject.png)
 
@@ -59,13 +66,12 @@ We'll split its markup in two parts: the outer HTML will be represented as Login
 public class LoginPage {
      
     @FindBy(css = "div#login-box")
-    private LoginBox loginBox;
- 
+    private LoginBox loginBox; 
 }
  
 @PageObject
 public class LoginBox {
-  
+
     @FindBy(id = "username")
     private WebElement usernameField;
   
@@ -77,10 +83,19 @@ public class LoginBox {
 }
 ```
 
-In this case we use FindBy annotation in the LoginPage to inject another page object: LoginBox. The FindBy annotations in the LoginBox looks for WebElements inside the div#login-box rather than in the whole page. The div#login-box can be called the LoginBox scope.
+Why is it so cool? The coolest part is under the hood: _usernameField_, _passwordField_ and _submitButton_ WebElements are located in scope limited to _div#login-box_ element!
 
-## @CurrentScope annotation
-We can access the scope itself, using @CurrentScope annotation:
+### @CurrentScope
+
+> What about a WebElement? Is it possible to have _div#login-box_ as a WebElement that I can access to? Something like _this_ object but for WebElements?
+
+Let's go back to our login page once more, but this time bare in mind that with Bobcat we can limit the scope for locating elements:
+
+![page object image](assets/currentscope.png)
+
+With @CurrentScope annotation we have an access to WebElement which represents the same limited scope that was used for locating @FindBy elements. In simple words:
+`WebElement scope = webdriver.findElement(By.cssSelector("div#login-box"))`
+will represent the same element as WebElement annotated with @CurrentScope:
 
 ```java
 @PageObject
@@ -90,20 +105,21 @@ public class LoginBox {
     @CurrentScope
     private WebElement currentScope; // it will be the div#login-box
  
-//...
+ }
 ```
 
 ## @Global annotation
-Usually page object shouldn't go out its scope, but sometime it's inevitable. If you want to find a WebElement on a whole page (rather than current scope defined by parent page objects), use @Global annotation:
+
+@Global annotation is the exact opposite to @CurrentScope. You may want to use it when there is a need to ignore scope limitation. But be careful and use it wisely. Possible use case: floating dialog.
 
 ```java
 @PageObject
 public class LoginBox {
   
     @Global
-    @FindBy(tagName = "head")
-    private WebElement pageBody;
+    @FindBy(css = ".floating.dialog")
+    private WebElement floatingDialog;
   
-//...
+}
 ```
 
