@@ -12,6 +12,12 @@
   * [[Sharing information between steps|ScenarioContext]]
 * [[Traffic analyzer|TrafficAnalyzer]]
 * [[Email support|EmailGuide]]
+* [[Reporting]]
+* [[Cloud integration]]
+* [[Mobile integration]]
+* [[Executing tests on different environments]]
+  * [[Properties injection]]
+* [[Working with multiple threads]]
 
 ***
 ### AEM Related Features
