@@ -74,7 +74,7 @@ After that we should clear the parsys as it should be always empty. The `cleanUp
 		assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
 	}
 ```
-In the first line we are inserting the Section Header Component into our parsys. The class of this component have the following annotation:
+In the first line we are inserting the Section Header Component into our parsys. Class of this component has the following annotation:
 ```java
 @AemComponent(cssClassName = "section-header", group = "Geometrixx Media", name = "Section Header")
 ```
