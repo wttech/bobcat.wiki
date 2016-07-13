@@ -28,6 +28,7 @@
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
   * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
 * AEM Classic Authoring Advanced usage
+  *  [[Aem Components|AemComponent]]   
   * [[working with author pages]]
     * [[author helper]]
   * [[working publish pages]]
