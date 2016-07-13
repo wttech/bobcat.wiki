@@ -6,7 +6,7 @@ Properties are really useful when we want to provide some data in code without t
 homepage.url="http://localhost:8080/index.html
 ```
 
-Now we'll see how to obtain the value of this particular property in code.
+Now we'll see how to obtain the value of this particular property in code in two different ways.
 ## Named properties
 
 To retrieve a property from the property files, you use Guice's `@Inject` annotation with additional `@Named` annotation.
