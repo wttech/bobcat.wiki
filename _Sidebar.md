@@ -28,7 +28,7 @@
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
   * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
 * AEM Classic Authoring Advanced usage
-  *  [[Aem Components|AemComponent]]   
+  *  [[Aem Component|AemComponent]]   
   * [[working with author pages]]
     * [[author helper]]
   * [[working publish pages]]
@@ -38,7 +38,7 @@
      * [[rich text]]
   * [[context menu]]
   * [[content tree]]
-  * [[content finder]]
+  * [[Content Finder|ContentFinder]]
   * [[how to store component configurations|Storing-component-configurations]]
 * [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
