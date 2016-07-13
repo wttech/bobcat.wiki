@@ -39,6 +39,6 @@
   * [[context menu]]
   * [[content tree]]
   * [[content finder]]
-  * [[how to store component configurations]]
+  * [[how to store component configurations|Storing-component-configurations]]
 * [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
