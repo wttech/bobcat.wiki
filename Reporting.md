@@ -79,53 +79,6 @@ logger.event("checkingPresence", "By css (.my.custom.locator)", end - start);
 
 Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.
 
-### Bobcat assertions
-
-`BobcatAssertions` class contains basic assertions.
-For each assertion, framework will create a corresponding log entry, indicating if the assertion succeeded or failed.
-If you want to use the assertions, inject an instance of `BobcatAssertions` in your test class:
-
-```java
-
-@RunWith(TestRunner.class)
-@Modules(GuiceModule.class)
-public class RegexMatcherTest {
- 
-    private static final String REGEX = "[A-Z][a-z]{2}\\s[A-Z][a-z]{2}\\s\\d{1,2}\\s\\d{1,2}:\\d{1,2}:\\d{1,2}\\s[A-Z]{2,4}\\s[0-9]{4}";
- 
-    @Inject
-    private BobcatAssertions bobcatAssertions;
- 
-    @Test
-    public void regexMatcherTest() {
-        String time = Calendar.getInstance().getTime().toString();
-        bobcatAssertions.assertMatches(time, REGEX);
-    }
-}
-```
-
-Most of the assertions in `BobcatAssertions` are hard assertions. We call an assertion hard if it breaks test execution immediately when it fails:
-
-```java
-
-@RunWith(TestRunner.class)
-@Modules(GuiceModule.class)
-public class CqSidekickTest {
-    // ...
- 
-    @Test
-    public void testGridByIndex() {
-        sidekick.clickTab(SidekickTab.VERSIONING);
-        sidekick.expandSectionIfCollapsed(SidekickSection.LAUNCHES);
-        assertions.assertTrue("Checkbox is not selected", sidekick.getGrid(SidekickSection.LAUNCHES).getGridRow(0).selectGridCheckbox().isGridRowCheckboxSelected());
-    }
- 
-    // ...
-}
-```
-
-**There is one assertion that is not hard, `softAssert`. If `softAssert` fails, framework will create an error log entry, mark the test as failed and the test execution will continue.**
-
 ## Subreports
 
 Subreport is a named section of the log, consisting of a group of log entries.
