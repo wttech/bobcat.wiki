@@ -28,7 +28,7 @@ private String homepageUrl;
 It is also possible to inject Properties instance. This instance is initialized by Bobcat and contains all the properties that Bobcat found in the property files.
 Example:
 ```java
-
+@Test
 public class MyTest{
     // ...
  
