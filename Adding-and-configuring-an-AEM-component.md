@@ -68,17 +68,12 @@ Since we have control of the parsys intwo which we want to insert our compnentnt
 @Test
 public void testAddingAndEditingSectionHeader() {
 	SectionHeaderComponent sectionHeaderComponent = parsys.insertComponent(SectionHeaderComponent.class);
-	AemDialog dialog = sectionHeaderComponent.getDialog();
-	dialog.open();
-	AemTextField title = sectionHeaderComponent.getHeaderText();
-	title.setValue(TEST_VALUE);
-	dialog.ok();
 
 	//wait until page reloads after modifying the component
 	assertTrue(summerBlockbusterHitsPage.isDisplayed());
 	sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
 
-	assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
+	assertThat(sectionHeaderComponent , CoreMatchers.notNullValue());
 }
 ```
 
@@ -90,10 +85,10 @@ It provides information where the component is located in the sidekick so Bobcat
 
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
-The `cssClassName` property is helpful during component presence verification. Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window first:
+The `cssClassName` property is helpful during component presence verification. 
 
 ## Editing a component
-Now, let's edit this component by providing our custom value for Header Text property in the dialog window. We need to obtain `AemDialog` of this component at first.
+Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window first. Now, let's edit this component by providing our custom value for Header Text property in the dialog window. We need to obtain `AemDialog` of this component at first.
 
 ```java
 AemDialog dialog = sectionHeaderComponent.getDialog();
