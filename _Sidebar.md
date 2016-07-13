@@ -7,7 +7,7 @@
   * [[Explicit Waits|Explicit-Waits]]
   * [[Actions|Bobcat-Actions]]
   * [[Working with frames|Frames]]
-      * [[Drag and drop|Drag-And-Drop]]
+      * [[Drag and drop|Drag-And-Drop-within-frames]]
 * Cucumber enhancements
   * [[Sharing information between steps|ScenarioContext]]
 * [[Traffic analyzer|TrafficAnalyzer]]
