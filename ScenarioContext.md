@@ -16,4 +16,4 @@
  
         scenarioContext.getString("property")
 ```
-`ScenarioContext` class has build-in helpers for getting String's and List's  or get method for other types, where Object type must me provided.
+`ScenarioContext` class has build-in helpers for getting String's and List's  or get method for other types, where Object type must be provided.
