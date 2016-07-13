@@ -1,3 +1,10 @@
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+
+* Finding a parsys
+* [[Adding a component|Adding-a-component-into-parsys]]
+* [[Editing a component|Editing-a-component]]
+* [[Summary|Summary]]
+
 # Finding a parsys
 Let's go to `/cf#/content/geometrixx-media/en/entertainment/summer-blockbuster-hits-and-misses.html` page. We can find our parsys there as shown on the image:
 ![Top parsys](./assets/parsys.png)
