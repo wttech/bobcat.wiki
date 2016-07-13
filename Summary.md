@@ -1,7 +1,7 @@
 This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
 
 * [[Finding a parsys|Finding-a-parsys]]
-* [[Adding a component|Adding-a-component]]
+* [[Adding a component|Adding-a-component-into-parsys]]
 * [[Editing a component|Editing-a-component]]
 * Summary
 
