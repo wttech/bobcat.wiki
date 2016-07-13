@@ -1,6 +1,9 @@
 # Adding and configuring a component
 
-This guide will show you how to add an example component, configure it and perform configuration validation using Bobcat. We will use provided `SummerBlockbusterHitsPage` and `SectionHeaderComponent` classes. So what's our test scenario? We will find our top parsys, insert a Section Header component there, modify default value and check if the provided value is saved and displayed properly. Let's start from finding our parsys into which Bobcat will insert a component. Let's go to `/cf#/content/geometrixx-media/en/entertainment/summer-blockbuster-hits-and-misses.html` page. We can find our parsys there as shown on the image:
+This guide will show you how to add an example component, configure it and perform configuration validation using Bobcat. We will use provided `SummerBlockbusterHitsPage` and `SectionHeaderComponent` classes. So what's our test scenario? We will find our top parsys, insert a Section Header component there, modify default value and check if the provided value is saved and displayed properly. Let's start from finding our parsys into which Bobcat will insert a component. 
+
+## Finding a parsys
+Let's go to `/cf#/content/geometrixx-media/en/entertainment/summer-blockbuster-hits-and-misses.html` page. We can find our parsys there as shown on the image:
 ![Top parsys](./assets/parsys.png)
 As we can see our parsys lays under div element with `cq-placeholder-article-content-par_47article_47par1_47_42` class. We should add this parsys to our Page Object now. In order to do this let's add proper declaration of our parsys in the SummerBlockbusterHitsPage class:
 ```java
@@ -56,7 +59,11 @@ We've created `@Before` and `@After` annotated methods here. In the `openBlockbu
 ```java
 assertTrue(summerBlockbusterHitsPage.isDisplayed());
 ```
-After that we should clear the parsys as it should be always empty. The `cleanUp()` methods is clearing the parsys after test as well. Let's create out test scenario implementation now:
+After that we should clear the parsys as it should be always empty. The `cleanUp()` methods is clearing the parsys after test as well. 
+
+## Adding a component into parsys
+
+Since we have control of the parsys intwo which we want to insert our compnentnt, let's create out test scenario implementation now:
 ```java
 @Test
 public void testAddingAndEditingSectionHeader() {
@@ -84,6 +91,10 @@ It provides information where the component is located in the sidekick so Bobcat
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
 The `cssClassName` property is helpful during component presence verification. Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window first:
+
+## Editing a component
+Now, let's edit this component by providing our custom value for Header Text property in the dialog window. We need to obtain `AemDialog` of this component at first.
+
 ```java
 AemDialog dialog = sectionHeaderComponent.getDialog();
 dialog.open();
@@ -126,6 +137,8 @@ So this simple line in our test method is checking whether our component shows w
 ```java
 assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
 ```
+
+## Summary
 And this is it! We've written a simple test case which is checking whether adding and configuring is working properly. The entire code can be found below:
 ```java
 package com.cognifide.test.summer;
