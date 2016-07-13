@@ -3,7 +3,7 @@
 Properties are really useful when we want to provide some data in code without the code itself. Bobcat supports convenient properties handling. Let's assume that we want to store homepage URL in some property and use it then in our test. In order to do that, we should add `.properties` file with defined data there. Create `pages.properties` file under `/src/main/config/common` directory with the following contents:
 
 ```properties
-homepage.url="http://localhost:8080/index.html
+homepage.url=http://localhost:8080/index.html
 ```
 
 Now we'll see how to obtain the value of this particular property in code in two different ways.
