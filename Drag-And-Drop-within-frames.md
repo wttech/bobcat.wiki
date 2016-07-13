@@ -1,4 +1,4 @@
-# Drag and drop
+# Drag and drop within frames
 
 Selenium offer easy to use drag and drop functionality:
 
