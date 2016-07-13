@@ -19,6 +19,7 @@ import com.google.inject.name.Named;
 @Inject
 @Named("homepage.url")
 private String homepageUrl;
+//..
  
 ```
 
