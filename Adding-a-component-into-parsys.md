@@ -1,3 +1,10 @@
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+
+* [[Finding a parsys|Finding-a-parsys]]
+* Adding a component
+* [[Editing a component|Editing-a-component]]
+* [[Summary|Summary]]
+
 # Adding a component into parsys
 
 Since we have control of the parsys intwo which we want to insert our compnentnt, let's create out test scenario implementation now:
