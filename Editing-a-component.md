@@ -1,3 +1,9 @@
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+* [[Finding a parsys|Finding-a-parsys]]
+* [[Adding a component|Adding-a-component-into-parsys]]
+** Editing a component
+* [[Summary|Summary]]
+
 # Editing a component
 Since we have our component inserted into parsys, we can edit it. In order to do that we need to open a dialog window first. Now, let's edit this component by providing our custom value for Header Text property in the dialog window. We need to obtain `AemDialog` of this component at first.
 
