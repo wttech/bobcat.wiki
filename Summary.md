@@ -1,3 +1,10 @@
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+
+* [[Finding a parsys|Finding-a-parsys]]
+* [[Adding a component|Adding-a-component]]
+* [[Editing a component|Editing-a-component]]
+* Summary
+
 # Summary
 And this is it! We've written a simple test case which is checking whether adding and configuring is working properly. The entire code can be found below:
 ```java
