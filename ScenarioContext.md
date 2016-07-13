@@ -37,4 +37,4 @@ private ScenarioContext scenarioContext;
 //...
 }
 ```
-As you can see `ScenarioContext` class has build-in helpers for getting String's and List's and other types. If you want to learn more about `ComponentConfigBuilder` and different ways if storing component configurations please refer to [Storing component configuration](../Storing-component-configurations) tutorial.
+As you can see `ScenarioContext` class has build-in helpers for getting String's and List's and other types. If you want to learn more about `ComponentConfigBuilder` and different ways if storing component configurations please refer to [Storing component configurations](../Storing-component-configurations) tutorial.
