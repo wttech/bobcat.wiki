@@ -43,13 +43,12 @@ public class MyTest{
 Example usage:
 
 ```java
-
-    public void myTestCase() {
-    //..
-         String homepageUrl = (String) properties.get("homepage.url");
-         bobcatWait.withTimeout(Timeouts.MEDIUM).until(
-             ExpectedConditions.urlToBe(homepageUrl));
-    //..
+public void myTestCase() {
+//..
+   String homepageUrl = (String) properties.get("homepage.url");
+   bobcatWait.withTimeout(Timeouts.MEDIUM).until(
+       ExpectedConditions.urlToBe(homepageUrl));
+ //..
 }
 ```
 
