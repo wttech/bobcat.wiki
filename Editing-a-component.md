@@ -49,3 +49,23 @@ So this simple line in our test method is checking whether our component shows w
 ```java
 assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
 ```
+
+This is the final test case implementation:
+```java
+    @Test
+    public void testAddingAndEditingSectionHeader() {
+        SectionHeaderComponent sectionHeaderComponent = parsys.insertComponent(SectionHeaderComponent.class);
+        AemDialog dialog = sectionHeaderComponent.getDialog();
+        dialog.open();
+        AemTextField title = sectionHeaderComponent.getHeaderText();
+        title.setValue(TEST_VALUE);
+        dialog.ok();
+
+        //wait until page reloads after modifying the component
+        assertTrue(summerBlockbusterHitsPage.isDisplayed());
+        sectionHeaderComponent = parsys.getFirstComponentOfType(SectionHeaderComponent.class);
+
+        assertThat(sectionHeaderComponent.getText(), is(TEST_VALUE));
+    }
+
+```
