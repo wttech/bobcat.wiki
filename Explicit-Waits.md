@@ -9,7 +9,7 @@ To use BobcatWait just inject it into your class.
 private BobcatWait wait;
 ```
 
-## Custom ExpectedConditions
+## Bobcat ExpectedConditions
 
 ### UrlExpectedConditions
 
@@ -25,4 +25,25 @@ Class contains custom conditions for WebElements, e.g.
 wait.withTimeout(10).until(CommonExpectedConditions.elementHasAttributeWithValue(menu, "class", "visible"));
 ```
 
+### JcrExpectedConditions
+Class contains expected conditions for JCR, e.g.
+```java
+  @Inject
+  private JcrAuthorUtils provider;
+  //..
+  bobcatWait.withTimeout(10).until(JcrExpectedConditions.nodeExist(provider.getSession(), "/content"));
+```
 
+### How to write own Expected Condition
+```java
+  @Inject
+  private WebDriver webDriver;
+
+  @Inject
+  private BobcatWait bobcatWait;
+  //..
+    bobcatWait.withTimeout(Timeouts.BIG).until(driver -> {
+      WebElement button = driver.findElement(By.className("my-button-class"));
+      return button.isEnabled();
+    }, 2);
+```
