@@ -55,6 +55,13 @@ When the project is successfully created your console should display something l
 
 Project structures for each archetype can be found in archetype readme file
 
+| Archetypes  |
+|---|
+| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]]
+| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]]|
+| [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]]
+| [[Bobcat AEM BDD|https://github.com/cogbobcat/bobcat-archetype-aem-bdd]]
+
 ## First test case
 
 ### JUnit
