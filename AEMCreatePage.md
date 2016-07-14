@@ -2,7 +2,40 @@
 
 Bobcat provides simple way to login into AEM and create a page
 
-### Test Example
+## Description
+```java
+@Inject
+private SiteAdminPage page;
+
+@Inject
+private AemLogin aemLogin;
+```
+Using GUICE we inject SiteAdminPage which represents _siteadmin_ page in AEM. Second object is AemLogin resposible for login into instance
+
+```java
+@Before
+public void openSiteadminPage() {
+  aemLogin.authorLogin();
+  page.open(BASE_PARENT_URL);
+}
+```
+Before test starts we have to login into AEM (AemLogin.authorLogin() uses properties defined in _instances.properties_) and open _siteadmin_. URL in open method allows to define on which level _siteadmin_ will be opened 
+
+```java
+if (!page.isPagePresent(CREATED_PAGE_TITLE)) {
+  page.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
+}
+```
+First we check if page we want to create already exist. Then we create new page, first argument is page title, second name of template we want to use
+
+```java
+if (page.isPagePresent(pageTitle)) {
+  page.deletePage(pageTitle);
+}
+```
+To cleanup after test we just delete created page if it exists
+
+## Test Example
 This is a simple test which logins into author instance, creates page and cleans after it is finished
 ```java
 package com.cognifide.bobcat.examples;
@@ -64,36 +97,3 @@ public class CreatePageTest {
   }
 }
 ```
-
-### Description
-```java
-@Inject
-private SiteAdminPage page;
-
-@Inject
-private AemLogin aemLogin;
-```
-Using GUICE we inject SiteAdminPage which represents _siteadmin_ page in AEM. Second object is AemLogin resposible for login into instance
-
-```java
-@Before
-public void openSiteadminPage() {
-  aemLogin.authorLogin();
-  page.open(BASE_PARENT_URL);
-}
-```
-Before test starts we have to login into AEM (AemLogin.authorLogin() uses properties defined in _instances.properties_) and open _siteadmin_. URL in open method allows to define on which level _siteadmin_ will be opened 
-
-```java
-if (!page.isPagePresent(CREATED_PAGE_TITLE)) {
-  page.createNewPage(CREATED_PAGE_TITLE, CREATE_PAGE_TEMPLATE);
-}
-```
-First we check if page we want to create already exist. Then we create new page, first argument is page title, second name of template we want to use
-
-```java
-if (page.isPagePresent(pageTitle)) {
-  page.deletePage(pageTitle);
-}
-```
-To cleanup after test we just delete created page if it exists
