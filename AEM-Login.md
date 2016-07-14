@@ -13,7 +13,7 @@ Example usage
 private AemLogin aemLogin;
  
 @Before
-public void init() {
+public void setup() {
     aemLogin.authorLogin();
 }
  
