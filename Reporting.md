@@ -27,7 +27,6 @@ Property file `report.properties` contains two properties that control behavior 
 
 Following logging utilities are available:
 * `Logger` – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
-* `BobcatAssertions` – a set of basic assertions that automatically create log entries in case of failure/success,
 * `@Subreport` annotation + associated interceptor.
 
 These utilities create log entries and store them in a in-memory collection. When reported is used, these entries are present in the report.
@@ -106,6 +105,7 @@ public void test() {
     logger.startSubreport("a");
     logger.info("2");
     someMethod();
+    logger.screenshot();
     logger.info("3");
     logger.endSubreport("a");
     logger.info("4");
