@@ -1,4 +1,4 @@
-# Fields with no label
+# Lists and fields with no label
 
 When providing configuration in BDD approach for complex types like multifields it sometimes happen that field has no label. Here is an example of handling such situation:
 ![Multifield](./assets/multifield.png)
