@@ -1,7 +1,7 @@
 # Fields with no label
 
 When providing configuration in BDD approach for complex types like multifields it sometimes happen that field has no label. Here is an example of handling such situation:
-![Multifield](./assets/multifield)
+![Multifield](./assets/multifield.png)
 
 Here's how to access the first textfield : 
 
@@ -11,7 +11,7 @@ Here's how to access the first textfield :
 
 Example with label:
 
-![Multifield](./assets/multifield1)
+![Multifield](./assets/multifield1.png)
 
 | Type  | Label   | Explanation   |
 |-------|---------|---------------|
