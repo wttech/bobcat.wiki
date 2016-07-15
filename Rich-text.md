@@ -15,7 +15,10 @@ However, you may not use HTML tags in the value section. Why is that? The reason
   }
 ```
 
-Now - if we want to make the "xyz" text bold we have to click a button responsible for that in the dialog window. `AemRichText` class has `click()` method which takes `RtButton` as argument. `RtButton` is an enum with all buttons you can click in the RichText dialog: 
+Now - if we want to make the "xyz" text bold we have to click a button responsible for that in the dialog window.
+![RichText buttons](./assets/richtext.png)
+
+ `AemRichText` class has `click()` method which takes `RtButton` as argument. `RtButton` is an enum with all buttons you can click in the RichText dialog: 
 * BOLD
 * ITALIC
 * UNDERLINE
