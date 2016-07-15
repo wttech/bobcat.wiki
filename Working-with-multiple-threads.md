@@ -43,7 +43,7 @@ public class MySuite {
 
 ## Cucumber
 
-To run Cucumber tests in parallel you should define `fork.count` configuration option for your test suite. You should define it under `maven-surefire-plugin` configuration in pom.xml file:
+To run Cucumber tests in parallel you should define `fork.count` configuration option for your test suite. This option can be defined under `maven-surefire-plugin` configuration in pom.xml file as shown below:
 
 ```xml
  <plugin>
