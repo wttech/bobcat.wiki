@@ -8,8 +8,8 @@ Do you want to start playing with Bobcat framework? There is no easiest way as s
 
 Bobcat comes with four archetype versions:
 
-| Archetypes|Description|
-|---|
+| Archetypes | Description|
+|---|---|---|
 | [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]] | Bobcat Archetype with JUnit support |
 | [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]] | Bobcat Archetype with Cucumber support |
 | [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]] | _Bobcat JUnit_ archetype enriched with AEM support |
