@@ -15,9 +15,9 @@ Example with label:
 
 Feature file configuration data table:  
 
-| Type  | Label   | Explanation   |
-|-------|---------|---------------|
-| multifield#0#text field  | Images list#Image path | |  
+| Type  | Label   |
+|-------|---------|
+| multifield#0#text field  | Images list#Image path |  
 
 As we can see after `multifield` type we provide index of an element from the list and then type of this particular element - this is the proper way to handle list items.
 
