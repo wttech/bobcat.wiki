@@ -4,6 +4,21 @@ Do you want to start playing with Bobcat framework? There is no easiest way as s
 
 ## Archetype
 
+#### Selecting version of Archetype
+
+Bobcat comes with four archetype versions:
+
+| Archetypes | Description|
+|---|---|---|
+| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]] | Bobcat Archetype with JUnit support |
+| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]] | Bobcat Archetype with Cucumber support |
+| [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]] | _Bobcat JUnit_ archetype enriched with AEM support |
+| [[Bobcat AEM BDD|https://github.com/cogbobcat/bobcat-archetype-aem-bdd]] | _Bobcat BDD_ archetype enriched with AEM support |
+
+You can select an archetype that suits your project and process best. 
+
+#### Generating new project from archetype
+
 In order to generate new project from archetype please type following command in the command line:
 
 ```
@@ -11,7 +26,7 @@ In order to generate new project from archetype please type following command in
 mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=5-SNAPSHOT
 ```
 
-select an archetype you want to generate:
+Select an archetype you want to generate:
 
 ```
 //TODO
@@ -19,7 +34,7 @@ select an archetype you want to generate:
 2: -> com.cognifide.qa.bb:bobcat-archetype (-)
 ```
 
-select newest available version, e.g. 1.0.0 and define following properties:
+Select newest available version, e.g. 1.0.0 and define following properties:
 
 ```
 Define value for property 'groupId': : com.cognifde.qa.bb
@@ -53,16 +68,14 @@ When the project is successfully created your console should display something l
 [INFO] ------------------------------------------------------------------------
 ```
 
-Project structures for each archetype can be found in archetype readme file
+#### Project structure
 
-| Archetypes  |
-|---|
-| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]]
-| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]]|
-| [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]]
-| [[Bobcat AEM BDD|https://github.com/cogbobcat/bobcat-archetype-aem-bdd]]
+Project structures for each archetype can be found in archetype README file.
 
 ## First test case
+
+Depends on which archetype you selected, you can develop your test cases in pure JUnit or in Cucumber. Below tutorial describes both approaches. 
+You can also switch from one approach to another using [[adding Cucumber]] or [[adding JUnit]] instructions.
 
 ### JUnit
 
