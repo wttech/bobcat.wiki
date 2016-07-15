@@ -68,4 +68,5 @@ This is the general way to configure the richtext component in any way you want.
   }
 ```
 
+For more information about providing component configuration please refer to [Storing component configurations tutorial](Storing-component-configurations)
 
