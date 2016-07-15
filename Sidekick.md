@@ -23,8 +23,28 @@ For all available methods please look into javadoc
 sidekick.clickComponentGroupToggle("General");
 ```
 
-###### Checking if component is present group on "Components" tab
+###### Checking if component group is present on "Components" tab
 ```java
 sidekick.isComponentGroupPresent("General");
 ```
 
+###### Checking if component is present on "Components" tab
+```java
+sidekick.isComponentPresent("Component", "Incorrect group");
+```
+
+###### Activating page
+```java
+sidekick.activatePage();
+```
+
+###### Opening page properties dialog
+```java
+sidekick.clickTab(SidekickTab.PAGE);
+sidekick.clickOperation(PageOperation.PAGE_PROPERTIES);
+```
+
+###### Go to preview mode
+```java
+sidekick.clickModeIcon(ModeIcon.PREVIEW);
+```
