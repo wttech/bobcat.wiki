@@ -19,4 +19,5 @@ BDD configuration data table:
 |-------|---------|---------------|
 | multifield#0#text field  | Images list#Image path | |  
 
+As we can see after `multifield` type we provide index of an element from the list - this is the proper way to handle list items.
 For more information about providing component configuration please refer to [Storing component configurations tutorial](Storing-component-configurations)
