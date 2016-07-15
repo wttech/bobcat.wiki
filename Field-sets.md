@@ -11,3 +11,6 @@ Configuration data table:
 | Type                | Label                             |
 |---------------------|-----------------------------------|
 | fieldset#text field | Reward applied state#Price prefix |
+
+
+For more information about providing component configuration please refer to [Storing component configurations tutorial](Storing-component-configurations)
