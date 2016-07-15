@@ -137,3 +137,10 @@ public void I_use_the_configuration_from_JSON(String configName) {
     scenarioContext.add(configName, config.getConfig());
 }
 ```
+
+## Complex fields
+
+For complex fields handling information please refer to:
+* [[Lists and fields with no label]]
+* [[Field sets]]
+* [[Rich text]]
