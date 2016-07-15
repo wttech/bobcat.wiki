@@ -18,6 +18,9 @@
 * [[Executing tests on different environments]]
   * [[Properties injection]]
 * [[Working with multiple threads]]
+* Tips and tricks
+  * [[Adding Cucumber to JUnit project]]
+  * [[Adding JUnit to Cucumber project]]
 
 ***
 ### AEM Related Features
