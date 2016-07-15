@@ -13,6 +13,8 @@ Example with label:
 
 ![Multifield](./assets/multifield1.png)
 
+BDD configuration data table:  
+
 | Type  | Label   | Explanation   |
 |-------|---------|---------------|
 | multifield#0#text field  | Images list#Image path | |  
