@@ -1,6 +1,6 @@
 # Field sets
 
-Handling Field Set configuration in BBD approach is similar to Multifield config. The only difference is lack of an index property.
+Handling Field Set configuration in Feature files is similar to Multifield config. The only difference is lack of an index property.
 
 Example fieldset:
 
