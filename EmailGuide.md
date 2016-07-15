@@ -59,7 +59,7 @@ Inject EmailClient for receiving email and EmailSender for sending emails:
 Create email message:
 ```java
     EmailData emailData = new EmailData();
-    emailData.setAddressFrom("test@servername.com);
+    emailData.setAddressFrom("test@servername.com");
     emailData.setAddressTo("test@servername.com");
     emailData.setMessageContent("this is bobcat test message");
     emailData.setSubject("test message");
