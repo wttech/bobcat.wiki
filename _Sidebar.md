@@ -41,9 +41,9 @@
     * [[author helper]]
   * [[working publish pages]]
   * advanced component interactions
-     * [[field with no label]]
-     * [[lists and field sets]]
-     * [[rich text]]
+     * [[Lists and fields with no label]]
+     * [[Field sets]]
+     * [[Rich text]]
   * [[context menu]]
   * [[content tree]]
   * [[Aem Content Finder|AemContentFinder]]
