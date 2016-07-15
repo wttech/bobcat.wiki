@@ -50,12 +50,12 @@ We provide starting and ending index of the text we wan to to select - in this c
 > Ok, but how to check if the text is bold now?
 
 There is a method for that can be useful here - `AemRichText#getInnerHTML` which returns the HTML of our richtext component - so when we want to check if the "xyz" is bold we need to check it against "\<p>\<b>xyz\</b>\</p>" text.
-What is this `<p>` tag here for? RichText component just wraps each line with paragraph tag, that's all.
  
 ```java
 assertThat(aemRichText.getInnerHTML(), containsString("<p><b>xyz</b></p>"));
 ```
-This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
+> What is this `<p>` tag here for? 
+RichText component just wraps each line with paragraph tag, that's all. This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
 
 ```java
  @Test
