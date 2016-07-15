@@ -13,7 +13,7 @@ Example with label:
 
 ![Multifield](./assets/multifield1.png)
 
-BDD configuration data table:  
+Feature file configuration data table:  
 
 | Type  | Label   | Explanation   |
 |-------|---------|---------------|
