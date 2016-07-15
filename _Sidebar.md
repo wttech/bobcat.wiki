@@ -26,8 +26,9 @@
   * [[How to login into AEM|AEM-Login]]
   * [[Adding new page|AemCreatePage]]
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
-  * [[Page activation|Activate-and-Deactivate-Page-in-AEM]]
 * AEM Classic Authoring Advanced usage
+  * [[Siteadmin|Siteadmin]] 
+    * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]] 
   *  [[Aem Component|AemComponent]]   
   * [[working with author pages]]
     * [[author helper]]
