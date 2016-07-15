@@ -29,6 +29,10 @@
   * [[How to login into AEM|AEM-Login]]
   * [[Adding new page|AemCreatePage]]
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
+    * [[Locating parsys on a page|Finding-a-parsys]]
+    * [[Adding component to a parsys|Adding-a-component-into-parsys]]
+    * [[Editing component|Editing-a-component]]
+    * [[Summary|Summary]]
 * AEM Classic Authoring Advanced usage
   * [[Siteadmin|Siteadmin]] 
     * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]] 
