@@ -35,7 +35,8 @@
     * [[Summary|Summary]]
 * AEM Classic Authoring Advanced usage
   * [[Siteadmin|Siteadmin]] 
-    * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]] 
+    * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]]
+  * [[Sidekick|Sidekick]]   
   *  [[Aem Component|AemComponent]]   
   * [[working with author pages]]
     * [[author helper]]
