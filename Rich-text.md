@@ -56,7 +56,9 @@ assertThat(aemRichText.getInnerHTML(), containsString("<p><b>xyz</b></p>"));
 ```
 > What is this `<p>` tag here for? 
 
-RichText component just wraps each line with paragraph tag, that's all. This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
+RichText component just wraps each line with paragraph tag, that's all. 
+
+This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
 
 ```java
  @Test
