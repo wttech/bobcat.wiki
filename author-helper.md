@@ -47,16 +47,14 @@ public enum DemoComponents implements Components {
 Appropriate Gherkin scenario:
 
 ```gherkin
- Scenario: As an author I can show title of Text Field Component
+ Scenario: As an author I can show title of Section Header Component
     Given I have opened Feedback page
     And parsys I'm working with is named "par"
     And my component configuration data is:
-      | tab            | type       | label        | value |
-      | Title and Text | text field | Element Name | name  |
-      | Title and Text | text field | Title        | Name  |
-      | Title and Text | checkbox   | Hide Title   | FALSE |
-      | Constraints    | checkbox   | Required     | TRUE  |
-    And I configure the "Text Field Component" component index "2" using my component configuration data
+      | tab            | type       | label        | value       |
+      | Section header | text field | Header Text  | text        |
+      | Section header | dropdown   | Header size  | Medium (h3) |
+    And I configure the "Section Header Component" component index "2" using my component configuration data
     Then Text Field Component with index "2" Title field is visible
 ```
 
