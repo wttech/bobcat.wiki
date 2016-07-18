@@ -41,7 +41,7 @@
   * [[working with author pages]]
     * [[Using Aem Author Helper]]
   * [[Working with Publish pages|Working-With-Publish-Pages]]
-  * advanced component interactions
+  * Advanced component interactions
      * [[Lists and fields with no label]]
      * [[Field sets]]
      * [[Rich text]]
