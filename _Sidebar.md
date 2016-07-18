@@ -45,7 +45,7 @@
      * [[Lists and fields with no label]]
      * [[Field sets]]
      * [[Rich text]]
-  * [[context menu]]
+  * [[Working with Context Menu]]
   * [[Using Aem Content Tree]]
   * [[Aem Content Finder|AemContentFinder]]
   * [[how to store component configurations|Storing-component-configurations]]
