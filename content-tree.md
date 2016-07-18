@@ -106,6 +106,20 @@ public class GeoSearchPage extends AbstractPage {
 This is all we need to implement our test:
 
 ```java
+import com.cognifide.qa.bb.aem.AemLogin;
+import com.cognifide.qa.bb.aem.dialog.classic.field.lookup.AemLookupField;
+import com.cognifide.qa.bb.aem.dialog.classic.field.lookup.AemPathWindow;
+import com.cognifide.qa.bb.aem.ui.AemDialog;
+import com.cognifide.qa.bb.constants.Timeouts;
+import com.cognifide.qa.bb.junit.Modules;
+import com.cognifide.qa.bb.junit.TestRunner;
+import com.cognifide.qa.bb.provider.selenium.BobcatWait;
+import com.cognifide.test.GuiceModule;
+import com.google.inject.Inject;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
 
 @RunWith(TestRunner.class)
 @Modules(GuiceModule.class)
