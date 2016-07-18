@@ -105,6 +105,6 @@ public class SidekickTest {
 }
 ```
 
-The only one thing to explain here is actually the `AemBubbleMessage' - you can use that when you want to check the notification info that AEM sends you via bubble message as shown below:
+The only one thing to explain here is actually the `AemBubbleMessage` - you can use that when you want to check the notification info that AEM sends you via bubble message as shown below:
 
 ![Bubble message](./assets/bubbleMessage.png)
