@@ -51,6 +51,8 @@ sidekick.clickModeIcon(ModeIcon.PREVIEW);
 
 ## Example test
 
+The example below shows how to implement a test for activating page from the sidekick:
+
 ```java
 package com.cognifide.test.summer;
 
