@@ -48,6 +48,6 @@
   * [[Working with Context Menu]]
   * [[Using Aem Content Tree]]
   * [[Aem Content Finder|AemContentFinder]]
-  * [[how to store component configurations|Storing-component-configurations]]
+  * [[Storing component configurations]]
 * [[Working with packages|PackageHandlers]]
 * [[Jcr Support|JcrSupport]]
