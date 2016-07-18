@@ -66,7 +66,7 @@ We've used out of the box `AemLookupField` class here which handles such dialog 
 
 ![Search component](./assets/searchComponent.png)
 
-As we can see at the image above, the component is located under dive with `cq-element-par_470004` class on it. Let's use it to implement Page Object of our page:
+As we can see at the image above, the component is located under div with `cq-element-par_470004` class on it. Let's use it to implement Page Object of our page:
 
 ```java
 import com.cognifide.qa.bb.aem.AbstractPage;
