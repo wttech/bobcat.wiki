@@ -40,7 +40,7 @@
   *  [[Aem Component|AemComponent]]   
   * [[working with author pages]]
     * [[author helper]]
-  * [[working publish pages]]
+  * [[Working with Publish pages|Working-With-Publish-Pages]]
   * advanced component interactions
      * [[Lists and fields with no label]]
      * [[Field sets]]
