@@ -38,7 +38,7 @@
     * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]]
   * [[Sidekick|Sidekick]]   
   *  [[Aem Component|AemComponent]]   
-  * [[working with author pages]]
+  * [[Working with author pages]]
     * [[Using Aem Author Helper]]
   * [[Working with Publish pages|Working-With-Publish-Pages]]
   * Advanced component interactions
