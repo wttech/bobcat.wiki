@@ -39,7 +39,7 @@
   * [[Sidekick|Sidekick]]   
   *  [[Aem Component|AemComponent]]   
   * [[working with author pages]]
-    * [[author helper]]
+    * [[Using Aem Author Helper]]
   * [[Working with Publish pages|Working-With-Publish-Pages]]
   * advanced component interactions
      * [[Lists and fields with no label]]
