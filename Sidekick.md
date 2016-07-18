@@ -48,3 +48,63 @@ sidekick.clickOperation(PageOperation.PAGE_PROPERTIES);
 ```java
 sidekick.clickModeIcon(ModeIcon.PREVIEW);
 ```
+
+## Example test
+
+```java
+package com.cognifide.test.summer;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+import static org.junit.Assert.assertTrue;
+
+import com.cognifide.qa.bb.aem.AemLogin;
+import com.cognifide.qa.bb.aem.ui.messages.AemBubbleMessage;
+import com.cognifide.qa.bb.aem.ui.sidekick.AemSidekick;
+import com.cognifide.qa.bb.junit.Modules;
+import com.cognifide.qa.bb.junit.TestRunner;
+import com.cognifide.test.GuiceModule;
+import com.google.inject.Inject;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+@RunWith(TestRunner.class)
+@Modules(GuiceModule.class)
+public class SidekickTest {
+
+  private static final String PAGE_SUCCESSFULLY_ACTIVATED_MESSAGE = "Page successfully activated";
+
+  @Inject
+  private AemLogin aemLogin;
+
+  @Inject
+  private SummerBlockbusterHitsPage summerBlockbusterHitsPage;
+
+  @Inject
+  private AemSidekick sidekick;
+
+  @Inject
+  private AemBubbleMessage bubbleMessage;
+
+  @Before
+  public void openSiteadminPage() {
+    aemLogin.authorLogin();
+    summerBlockbusterHitsPage.open();
+    assertTrue(summerBlockbusterHitsPage.isDisplayed());
+  }
+
+  @Test
+  public void pageShouldBeActivatedProperlyUsingSidekick() {
+    sidekick.activatePage();
+    String bubbleMessageText = bubbleMessage.waitForAemBubbleMessage().getBubbleMessageText();
+    assertThat(bubbleMessageText, is(PAGE_SUCCESSFULLY_ACTIVATED_MESSAGE));
+  }
+
+}
+```
+
+The only one thing to explain here is actually the `AemBubbleMessage' - you can use that when you want to check the notification info that AEM sends you via bubble message as shown below:
+
+![Bubble message](./assets/bubbleMessage.png)
