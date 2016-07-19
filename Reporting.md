@@ -121,6 +121,6 @@ Please notice that:
 * After test completes, all opened subreports will be closed automatically.
 
 ## Example HTML report
-Below you can find out how the exaple HTML test report looks like:
+Below you can find out how the example HTML test report looks like:
 
 ![Report](./assets/report.png)
