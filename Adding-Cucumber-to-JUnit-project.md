@@ -9,7 +9,7 @@ If you want to add Cucumber to JUnit project, you need to do 3 things:
 </dependency>
 ```
 
-* create CucumberInjectorSource
+* create CucumberInjectorSource.java
 ```
 package com.cognifide.vmmtp;
 
