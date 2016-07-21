@@ -75,7 +75,7 @@ Project structures for each archetype can be found in archetype README file.
 ## First test case
 
 Depends on which archetype you selected, you can develop your test cases in pure JUnit or in Cucumber. Below tutorial describes both approaches. 
-You can also switch from one approach to another using [[adding Cucumber]] or [[adding JUnit]] instructions.
+You can also switch from one approach to another using [adding Cucumber](https://github.com/cogbobcat/bobcat/wiki/Adding-Cucumber-to-JUnit-project) or [adding JUnit](https://github.com/cogbobcat/bobcat/wiki/Adding-JUnit-to-Cucumber-project) instructions.
 
 ### JUnit
 
