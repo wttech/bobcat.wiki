@@ -28,7 +28,7 @@ public class CucumberInjectorSource implements InjectorSource {
 }
 ```
 
-* create file cucumber-guice.properties under src/test/resources with path to CucumberInjectorSource
+* create cucumber-guice.properties under src/test/resources with path to CucumberInjectorSource
 ```
 guice.injector-source=com.cognifide.vmmtp.CucumberInjectorSource
 ```
