@@ -17,7 +17,7 @@ Now we need to access the `Header Text` dialog field and edit it. We can use a `
 private AemTextField headerText;
 ```
 
-The `@DialogField` annotation looks for the dialog field with provided label. Please note that dialog window has to be opened when using it.
+The `@DialogField` annotation searches for the dialog field with provided label. Please note that dialog window has to be opened when using it.
 ![Section Header component in the sidekick](./assets/dialog.png)
 The next two lines are responsible for providing a test value and saving it:
 ```java
