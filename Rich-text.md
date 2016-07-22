@@ -64,7 +64,7 @@ RichText component just wraps each line with paragraph tag, that's all.
 This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
 
 ```java
- @Test
+  @Test
   public void richtextTest_makeTextBold() {
     aemRichText.type("xyz");
     aemRichText.selectText(0, 3); 
