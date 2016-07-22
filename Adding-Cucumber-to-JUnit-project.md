@@ -28,10 +28,10 @@ public class CucumberInjectorSource implements InjectorSource {
 
 * create cucumber-guice.properties under src/test/resources with path to CucumberInjectorSource
 ```properties
-guice.injector-source=com.cognifide.vmmtp.CucumberInjectorSource
+guice.injector-source=com.cognifide.CucumberInjectorSource
 ```
 
-* create package 'hooks' under src/main/java/com.cognifide.vmmtp
+* create package 'hooks' under src/main/java/com.cognifide
 
 * create TakeScreenshot.java in hooks
 ```java
