@@ -9,7 +9,7 @@ You may provide RichText configuration in your Feature File as with other dialog
 However, you may not use HTML tags in the value section. Why is that? The reason for this is how richtext component works. If you would type the raw HTML into RichText component, the HTML tags would be escaped and visible as text in the result. The way for manipulating styling etc. is to use RichText controls in the dialog. Bobcat has predefined utilities for doing so. Let's say that we want to bold selected text and assume that this is the step implementation in which we want to do that:
 
 ```java
- @Test
+  @Test
   public void richtextTest_makeTextBold() {
     aemRichText.type("xyz");
   }
