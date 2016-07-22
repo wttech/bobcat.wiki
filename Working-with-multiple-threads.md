@@ -1,6 +1,6 @@
 # Multi-threaded tests
 
-You can execute you tests in parallel from both jUnit and Cucumber approaches
+You can execute your tests in parallel from both jUnit and Cucumber approaches
 
 There are two things that you need to do to run tests in parallel:
 * tell Bobcat in how many threads it should run the tests,
