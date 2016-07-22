@@ -1,6 +1,6 @@
 # Scenario context
 
-In some cases you may want to share some state between scenario steps but only in a particular scenario context. This is when `ScenarioContext` comes with help. `ScenarioContext` is a communication channel  between scenario steps.  It was implemented as a `HashMap` where one step is storing information for other steps. Let's consider that we have scenario steps implementation in two different classes. If we wanted to share some information between two classes we can just inject `ScenarioContext` in both classes:
+In some cases you may want to share some state between scenario steps but only in a particular scenario context. This is when `ScenarioContext` comes with help. `ScenarioContext` is a communication channel  between scenario steps.  It was implemented as a `HashMap` where one step is storing information for other steps. Let's consider that we have scenario steps implementation in two different classes. If we want to share some information between two classes we can just inject `ScenarioContext` in both classes:
 
 ```java
 @ScenarioScoped
@@ -37,4 +37,4 @@ private ScenarioContext scenarioContext;
 //...
 }
 ```
-As you can see `ScenarioContext` class has build-in helpers for getting String's and List's and other types. If you want to learn more about `ComponentConfigBuilder` and different ways if storing component configurations please refer to [Storing component configurations](../Storing-component-configurations) tutorial.
+As you can see `ScenarioContext` class has built-in helpers for getting String's and List's and other types. If you want to learn more about `ComponentConfigBuilder` and different ways if storing component configurations please refer to [Storing component configurations](../Storing-component-configurations) tutorial.
