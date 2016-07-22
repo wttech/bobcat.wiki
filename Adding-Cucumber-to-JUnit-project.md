@@ -33,7 +33,7 @@ guice.injector-source=com.cognifide.CucumberInjectorSource
 
 * create package 'hooks' under src/main/java/com.cognifide
 
-* create TakeScreenshot.java in hooks
+* create TakeScreenshot.java in hooks package
 ```java
 import com.google.inject.Inject;
 import cucumber.api.Scenario;
@@ -68,7 +68,7 @@ public class TakeScreenshot {
 
 ```
 
-* create also WindowMaximize.java in hooks
+* create also WindowMaximize.java in hooks package
 ```java
 import com.google.inject.Inject;
 import cucumber.api.java.Before;
