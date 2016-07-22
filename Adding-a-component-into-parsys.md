@@ -7,7 +7,7 @@ This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
 
 # Adding a component into parsys
 
-Since we have control of the parsys into which we want to insert our compnentnt, let's create out test scenario implementation now:
+Since we have control of the parsys into which we want to insert our component, let's create out test scenario implementation now:
 ```java
 @Test
 public void testAddingAndEditingSectionHeader() {
