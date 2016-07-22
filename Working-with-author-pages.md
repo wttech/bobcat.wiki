@@ -30,7 +30,7 @@ public class SquarePage extends AbstractPage {
 
 The ```AbstractPage``` class provides methods for opening page and verifying that loaded page has proper title.
 
-Let's open ```Square``` page and verify that is was properly loaded.
+Let's open ```Square``` page and verify that it was properly loaded.
 
 ```java
 @RunWith(TestRunner.class)
