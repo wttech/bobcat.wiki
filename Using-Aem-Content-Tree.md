@@ -167,7 +167,7 @@ private static final int OPENING_PAGE_TIMEOUT_IN_SECONDS = 200;
 
 ```
 
-The `#getLookupField()` method is just collecting and returning the `AemLookupField` which will a subject to configure in our test. In the test method we are selecting the "Geometrixx Gov" catalog. Why this is not a full path? Bobcat sees only what the end user can see so we need to click on something visible in the dialog window:
+The `#getLookupField()` method is just collecting and returning the `AemLookupField` which will be a subject to configure in our test. In the test method we are selecting the "Geometrixx Gov" catalog. Why this is not a full path? Bobcat sees only what the end user can see so we need to click on something visible in the dialog window:
 
 ![Pathfield Dialog](./assets/pathfieldDialog.png)
 
