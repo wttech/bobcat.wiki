@@ -41,7 +41,7 @@ siteAdminPage.clickYesOnConfirmationWindow();
 
 ##### Select page in grid
 ```java
-siteAdminPage..getGrid().selectPageByTitle("Page Title");
+siteAdminPage.getGrid().selectPageByTitle("Page Title");
 ```
 
 ##### Creating a new site
