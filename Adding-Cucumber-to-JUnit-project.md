@@ -1,7 +1,7 @@
 If you want to add Cucumber to JUnit project, you need to do few things:
 
 * add this dependency to pom.xml
-```
+```xml
 <dependency>
         <groupId>com.cognifide.qa.bb</groupId>
         <artifactId>bb-cumber</artifactId>
@@ -10,7 +10,7 @@ If you want to add Cucumber to JUnit project, you need to do few things:
 ```
 
 * create CucumberInjectorSource.java
-```
+```java
 package com.cognifide.vmmtp;
 
 import com.google.inject.Guice;
@@ -29,14 +29,14 @@ public class CucumberInjectorSource implements InjectorSource {
 ```
 
 * create cucumber-guice.properties under src/test/resources with path to CucumberInjectorSource
-```
+```properties
 guice.injector-source=com.cognifide.vmmtp.CucumberInjectorSource
 ```
 
 * create package 'hooks' under src/main/java/com.cognifide.vmmtp
 
 * create TakeScreenshot.java in hooks
-```
+```java
 package com.cognifide.vmmtp.hooks;
 
 import com.google.inject.Inject;
@@ -73,7 +73,7 @@ public class TakeScreenshot {
 ```
 
 * create also WindowMaximize.java in hooks
-```
+```java
 package com.cognifide.vmmtp.hooks;
 
 import com.google.inject.Inject;
