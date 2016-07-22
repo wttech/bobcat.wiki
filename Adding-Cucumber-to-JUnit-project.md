@@ -11,8 +11,6 @@ If you want to add Cucumber to JUnit project, you need to do few things:
 
 * create CucumberInjectorSource.java
 ```java
-package com.cognifide.vmmtp;
-
 import com.google.inject.Guice;
 import com.google.inject.Injector;
 import cucumber.api.guice.CucumberModules;
@@ -37,8 +35,6 @@ guice.injector-source=com.cognifide.vmmtp.CucumberInjectorSource
 
 * create TakeScreenshot.java in hooks
 ```java
-package com.cognifide.vmmtp.hooks;
-
 import com.google.inject.Inject;
 import cucumber.api.Scenario;
 import cucumber.api.java.After;
@@ -74,8 +70,6 @@ public class TakeScreenshot {
 
 * create also WindowMaximize.java in hooks
 ```java
-package com.cognifide.vmmtp.hooks;
-
 import com.google.inject.Inject;
 import cucumber.api.java.Before;
 import org.openqa.selenium.WebDriver;
