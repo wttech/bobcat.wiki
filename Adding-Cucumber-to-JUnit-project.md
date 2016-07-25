@@ -91,4 +91,4 @@ public class WindowMaximize {
 }
 ```
 
-That's all! Now you can develop your test cases in JUnit or in Cucumber! Go to [Getting Started](https://github.com/cogbobcat/bobcat/wiki/Getting-Started) to look how to do it.
+That's all! Now you can develop your test cases in JUnit and in Cucumber! Go to [Getting Started](https://github.com/cogbobcat/bobcat/wiki/Getting-Started) to look how to do it.
