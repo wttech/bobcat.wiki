@@ -1,6 +1,10 @@
 # How to write 'hello world' test case?
 
 Do you want to start playing with Bobcat framework? There is no easiest way as start by example. Let’s start and generate project from archetype.
+## Developer setup guide
+Before you start, make sure you have installed:
+* JDK 1.8
+* Maven 3.3.3 or later
 
 ## Archetype
 
