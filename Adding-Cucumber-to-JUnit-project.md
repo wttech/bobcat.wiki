@@ -1,6 +1,6 @@
 If you want to add Cucumber to JUnit project, you need to do few things:
 
-* add this dependency to pom.xml
+### Add this dependency to pom.xml
 ```xml
 <dependency>
         <groupId>com.cognifide.qa.bb</groupId>
@@ -9,6 +9,7 @@ If you want to add Cucumber to JUnit project, you need to do few things:
 </dependency>
 ```
 
+### Create Cucumber Injector
 * create CucumberInjectorSource.java
 ```java
 import com.google.inject.Guice;
@@ -31,6 +32,7 @@ public class CucumberInjectorSource implements InjectorSource {
 guice.injector-source=com.cognifide.CucumberInjectorSource
 ```
 
+### Create Hooks
 * create package 'hooks' under src/main/java/com.cognifide
 
 * create TakeScreenshot.java in hooks package
@@ -88,3 +90,5 @@ public class WindowMaximize {
 	}
 }
 ```
+
+That's all! Now you can develop your test cases in JUnit or in Cucumber! Go to [Getting Started](https://github.com/cogbobcat/bobcat/wiki/Getting-Started) to look how to do it.
