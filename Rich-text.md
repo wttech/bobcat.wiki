@@ -40,7 +40,7 @@ Now - if we want to make the "xyz" text bold we have to click a button responsib
 * INDENT
 * REMOVE_STYLE
 
-The buttons that interesting us in this case is `BOLD`. Here's how to click it:
+The buttons that are interesting for us in this case is `BOLD`. Here's how to click it:
 
 ```java
 aemRichText.click(RtButton.BOLD);
