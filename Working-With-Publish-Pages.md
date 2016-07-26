@@ -29,7 +29,7 @@ This tells Bobcat to open declared pages on the Publish instance of your AEM. Wi
 * publish.login
 * publish.password
 
-## Example usage in test:
+## Example usage in test
 
 Usage of publish pages doesn't differ from author pages.
 
