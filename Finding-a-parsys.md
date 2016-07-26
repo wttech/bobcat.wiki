@@ -1,10 +1,3 @@
-This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
-
-* Finding a parsys
-* [[Adding a component|Adding-a-component-into-parsys]]
-* [[Editing a component|Editing-a-component]]
-* [[Summary|Summary]]
-
 # Finding a parsys
 To be able to insert a component, we need to have control over a parsys first. We have to find the parys we want to use int the DOM. Let's go to `/cf#/content/geometrixx-media/en/entertainment/summer-blockbuster-hits-and-misses.html` page. The top parsys is the one which is interesting us in this scenario. We can find it as shown on the image:
 ![Top parsys](./assets/parsys.png)
@@ -63,3 +56,10 @@ We've created `@Before` and `@After` annotated methods here. In the `openBlockbu
 assertTrue(summerBlockbusterHitsPage.isDisplayed());
 ```
 After that we should clear the parsys as it should be always empty. The `cleanUp()` methods is clearing the parsys after test as well. Now we can implement a test scenario which is adding a component into our parsys.
+
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+
+* Finding a parsys
+* [[Adding a component|Adding-a-component-into-parsys]]
+* [[Editing a component|Editing-a-component]]
+* [[Summary|Summary]]
