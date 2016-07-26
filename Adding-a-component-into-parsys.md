@@ -22,7 +22,7 @@ It provides information where the component is located in the sidekick so Bobcat
 
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
-The `cssClassName` property is helpful during component presence verification. This test case only inserts a component and checks whether it has been added to the page properly. Now let's try to edit it using a dialog!
+The `cssClassName` property is helpful during component presence verification. This test case only inserts a component and checks whether it has been added to the page properly. The next step of this tutorial will be focuses on configuring a component using a configuration dialog window.
 
 This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
 
