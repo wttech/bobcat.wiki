@@ -19,36 +19,3 @@ In the first line we are inserting our `SectionHeaderComponent` into parsys. If 
 ![Context Menu](./assets/contextMenu.png)
 
 As the click action on Edit option causes dialog window to open - we can get it form the component's instance and click OK button to close it.
-
-## Getting Context Menu using Actions
-
-We can also do that by invoking `contextClick` method from `Actions` class:
-
-```java
-//...
-@Inject
-private Actions actions;
-
-//...
-  public void editComponentFromContextMenu() {
-//..
-    actions.contextClick(sectionHeaderComponent.getScope()).perform()
-//...
-  }
-//..
-```
-
-> But what is a "Scope" of this component?
-
-The scope of this component is just the `WebElement` which is defining it on the page. It's defined in the `SectionHeaderComponent` as follows:
-
-```java
-@Inject
-@CurrentScope
-private WebElement scope;
-```
-
-If you want to know more about `@CurrentScope` annotation, please refer to the [[Page Objects tutorial | PageObject#currentscope]].
-
-
-Using this approach is not recommended as you would have to obtain the `AemContextMenu` manually and be aware of frames. 
