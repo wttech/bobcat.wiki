@@ -1,4 +1,6 @@
-# Configuring Rich Text component
+# Rich Text component
+
+## RichText configuration
 
 You may provide RichText configuration in your Feature File as with other dialog fields, for example:
 
@@ -6,13 +8,17 @@ You may provide RichText configuration in your Feature File as with other dialog
 |-------|-----------|----------|-------------|
 | Tab1    | rich text   | Rich Text   | richtext |
 
-However, you may not use HTML tags in the value section. Why is that? The reason for this is how richtext component works. If you would type the raw HTML into RichText component, the HTML tags would be escaped and visible as text in the result. The way for manipulating styling etc. is to use RichText controls in the dialog. Bobcat has predefined utilities for doing so. Let's say that we want to bold selected text and assume that this is the step implementation in which we want to do that:
+However, you may not use HTML tags in the value section. Why is that? The reason for this is how richtext component works. If you would type the raw HTML into RichText component, the HTML tags would be escaped and visible as text in the result. 
+
+## Manipulating RichText content
+ 
+The way for manipulating styling etc. is to use RichText controls in the dialog. Bobcat has predefined utilities for doing so. Let's say that we want to bold selected text and assume that this is the step implementation in which we want to do that:
 
 ```java
-  @Test
-  public void richtextTest_makeTextBold() {
-    aemRichText.type("xyz");
-  }
+@Test
+public void richtextTest_makeTextBold() {
+  aemRichText.type("xyz");
+}
 ```
 
 Now - if we want to make the "xyz" text bold we have to click a button responsible for that in the dialog window.
@@ -34,15 +40,12 @@ Now - if we want to make the "xyz" text bold we have to click a button responsib
 * INDENT
 * REMOVE_STYLE
 
-The buttons that interesting us in this case is `BOLD`. So - let's click it!
+The buttons that interesting us in this case is `BOLD`. Here's how to click it:
 
 ```java
 aemRichText.click(RtButton.BOLD);
 ```
-
-> Ok, but this doesn't want to work
-
-While writing Bobcat test you have to put yourself in the position of a real person that would test that and proceed with the same steps as you would do while testing a functionality. So - what we've missed? When we want to make some text bold we need to select it first of course! So let's do that:
+But this is not sufficient to make the text bold. While writing Bobcat test you have to put yourself in the position of a real person that would test that and proceed with the same steps as you would do while testing a functionality. So - what we've missed? When we want to make some text bold we need to select it first. You can do that as shown below:
 
 ```java
 aemRichText.selectText(0, 3);
@@ -64,14 +67,14 @@ RichText component just wraps each line with paragraph tag, that's all.
 This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
 
 ```java
-  @Test
-  public void richtextTest_makeTextBold() {
-    aemRichText.type("xyz");
-    aemRichText.selectText(0, 3); 
-    aemRichText.click(RtButton.BOLD);
-    assertThat(aemRichText.getInnerHTML(), containsString("<p><b>xyz</b></p>));
-    aemDialog.ok();
-  }
+@Test
+public void richtextTest_makeTextBold() {
+  aemRichText.type("xyz");
+  aemRichText.selectText(0, 3); 
+  aemRichText.click(RtButton.BOLD);
+  assertThat(aemRichText.getInnerHTML(), containsString("<p><b>xyz</b></p>));
+  aemDialog.ok();
+}
 ```
 
 For more information about providing component configuration please refer to [Storing component configurations tutorial](Storing-component-configurations)
