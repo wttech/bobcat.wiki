@@ -4,8 +4,21 @@ Working with publish pages is similar to author pages. The only difference is ex
 
 ```java
 @PageObject
-public class SummerBlockbusterHitsPage extends PublishPage {
-//..
+public class SquarePage extends PublishPage {
+
+   private static final String URL = "/content/geometrixx/en/products/square.html";
+
+   private static final String PAGE_TITLE = "Square";
+
+   @Override
+   public String getContentPath() {
+      return URL;
+   }
+
+   @Override
+   public String getPageTitle() {
+      return PAGE_TITLE;
+   }
 }
 ```
 
@@ -15,3 +28,27 @@ This tells Bobcat to open declared pages on the Publish instance of your AEM. Wi
 * publish.ip
 * publish.login
 * publish.password
+
+## Example usage in test:
+
+Usage of publish pages doesn't differ from author pages.
+
+```java
+@RunWith(TestRunner.class)
+@Modules(GuiceModule.class)
+public class SquarePageTest {
+
+  @Inject
+  private AemLogin aemLogin;
+
+  @Inject
+  private SquarePage squarePage;
+
+  @Test
+  public void openSquarePageTest() {
+    aemLogin.authorLogin();
+    squarePage.open();
+    assertTrue(squarePage.isDisplayed());
+  }
+}
+```
