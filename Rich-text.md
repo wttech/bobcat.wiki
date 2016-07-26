@@ -64,6 +64,8 @@ assertThat(aemRichText.getInnerHTML(), containsString("<p><b>xyz</b></p>"));
 
 RichText component just wraps each line with paragraph tag, that's all. 
 
+## Example test method 
+
 This is the general way to configure the richtext component in any way you want. The final test implementation can be found below:
 
 ```java
