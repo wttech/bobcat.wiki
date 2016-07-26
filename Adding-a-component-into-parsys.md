@@ -1,10 +1,3 @@
-This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
-
-* [[Finding a parsys|Finding-a-parsys]]
-* Adding a component
-* [[Editing a component|Editing-a-component]]
-* [[Summary|Summary]]
-
 # Adding a component into parsys
 
 Since we have control of the parsys into which we want to insert our component, let's create our test scenario implementation now:
@@ -30,3 +23,10 @@ It provides information where the component is located in the sidekick so Bobcat
 ![Section Header component in the sidekick](./assets/sidekick.png)
 
 The `cssClassName` property is helpful during component presence verification. This test case only inserts a component and checks whether it has been added to the page properly. Now let's try to edit it using a dialog!
+
+This is a part of AEM Authoring tutorial, please refer to other tutorial steps:
+
+* [[Finding a parsys|Finding-a-parsys]]
+* Adding a component
+* [[Editing a component|Editing-a-component]]
+* [[Summary|Summary]]
