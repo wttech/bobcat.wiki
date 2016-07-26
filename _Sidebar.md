@@ -27,7 +27,7 @@
  
 1. Authoring tutorial - Classic
   * [[How to login into AEM|AEM-Login]]
-  * [[Adding new page|AemCreatePage]]
+  * [[Adding new page|Aem-Create-Page]]
   * [[Adding and editing component|Adding-and-configuring-an-AEM-component]]
     * [[Locating parsys on a page|Finding-a-parsys]]
     * [[Adding component to a parsys|Adding-a-component-into-parsys]]
