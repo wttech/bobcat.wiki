@@ -8,7 +8,7 @@ You can use multiple reporters or no reporters at all. To configure reporters se
 
 ```properties
 # possible values: html, json, simple, stdout
-bobcat.report.reporter=html,json,simple,stdout
+bobcat.report.reporters=html,json,simple,stdout
 ```
 
 Simply by using test runners and turning reporting on (with a single property) you will get a basic yet comprehensive report.
