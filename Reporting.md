@@ -21,7 +21,7 @@ If a test fails, the rule automatically creates a screenshot entry and attaches 
 ## Properties
 Property file `report.properties` contains two properties that control behavior of the reporting framework:
 * `bobcat.report.path` – directory where Bobcat stores report files. Default value: `./target/report`.
-* `bobcat.report.reporter` – reporter types; allowed values are : html, json, simple, stdout. Any comma-separated combination of these values is allowed.
+* `bobcat.report.reporters` – reporter types; allowed values are : html, json, simple, stdout. Any comma-separated combination of these values is allowed.
 
 ## Logging utilities
 
