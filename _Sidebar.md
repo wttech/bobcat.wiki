@@ -49,8 +49,8 @@
   * [[Using Aem Content Tree]]
   * [[Aem Content Finder|AemContentFinder]]
   * [[Storing component configurations]]
-* [[Working with packages|PackageHandlers]]
-* [[Jcr Support|JcrSupport]]
+ * [[Working with packages|PackageHandlers]]
+ * [[Jcr Support|JcrSupport]]
 2. Authoring tutorial - Touch UI
   * Adding and editing a component
     * [[Adding a new page]]
