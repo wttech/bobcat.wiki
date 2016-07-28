@@ -1,6 +1,6 @@
 # Component configurer
 
-The Dialog Configurer allows you to configure dialog fields with YAML configuration. There are some predefined field types, but you can write your own types if you want. At first let's take a look at the exaple of configuring Title component form Geometrixx site.
+The Dialog Configurer allows you to configure dialog fields with YAML configuration. There are some predefined field types, but you can write your own types if you want. At first let's take a look at the example of configuring Title component form Geometrixx site.
 
 ## Example configuration
 
@@ -21,7 +21,7 @@ The `titleSmall` key is used for obtain this particular configuration as there c
 
 ## Complex fields
 
-Field like multifield takes usually more than one value. There is a `MULTIFIELD` type defined in Bobcat which can be used as follows:
+Fields like multifield takes usually more than one value. There is a `MULTIFIELD` type defined in Bobcat which can be used:
 
 ```yaml
 ...
@@ -109,4 +109,23 @@ public class Textfield implements DialogField {
 }
 ```
 
-The code is very simple - the only method we need to implement is `setValue(Object value)`. In this example we are expecting value to be a String and typing it into the input WebElement which is being found by css selector.
+The code is very simple - `setValue(Object value)` method is managing the field and providing a value for it. In this example we are expecting value to be a String and typing it into the `input` WebElement which is being found by css selector. 
+The `getType()` method returns a String which is used then in YAML configuration where we are providing type for a particular dialog field. 
+
+There is one more thing we need to care about - dialog field registration. If we want Bobcat to be aware of our Dialog Field we need to register it first. In order to do that we need to define our Guice module inside which we bind our Dialog Field implementation. This can lead as example:
+
+```java
+import com.google.inject.AbstractModule;
+import com.google.inject.multibindings.Multibinder;
+import com.cognifide.qa.bb.aem.pageobjects.touchui.dialogfields.DialogField;
+
+public class FieldsModule extends AbstractModule {
+
+  @Override
+  protected void configure() {
+    Multibinder<DialogField> fieldsBinder = Multibinder.newSetBinder(binder(), DialogField.class);
+    fieldsBinder.addBinding().to(TextField.class);
+ }
+```
+
+This module registers the `Textfield` dialog field and makes it usable.
