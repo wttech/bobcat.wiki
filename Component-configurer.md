@@ -85,3 +85,28 @@ page.configureComponent(parsys, "Text", "titleSmall");
 This will configure first component under selected parsys with configuration form YAML file of key `titleSmall` defined in the very first section of this tutorial.
 
 ## Implementing custom dialog fields
+
+You can implement your own dialog field by implementing `DialogField` interface. Let's take a look at the `TEXTFIELD` implementation as the example:
+
+
+```java
+@PageObject
+public class Textfield implements DialogField {
+
+  @FindBy(css = ".coral-Textfield:not([type='hidden']")
+  private WebElement input;
+
+  @Override
+  public void setValue(Object value) {
+    input.clear();
+    input.sendKeys(String.valueOf(value));
+  }
+
+  @Override
+  public String getType() {
+    return FieldType.TEXTFIELD.name();
+  }
+}
+```
+
+The code is very simple - the only method we need to implement is `setValue(Object value)`. In this example we are expecting value to be a String and typing it into the input WebElement which is being found by css selector.
