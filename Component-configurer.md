@@ -43,7 +43,7 @@ Slides:
               value: slide3
 ``` 
 
-## Usage in the test implementation
+## Usage in test implementation
 
 To configure a component with desired configuration defined in YAML file, we need to use `AuthorPage` instance. At first we need to obtain a page from `AuthorPageFactory`
 
