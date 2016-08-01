@@ -43,3 +43,24 @@ public class TextComponent {
 ```
 
 Since the `TextComponent` is a `PageObject` - it's referring to the existing element in the DOM. This allows you to get HTML attributes from it like `outerHTML` as in this example. It returns markup of the component which can be put against any test case. 
+
+## Notice
+
+There is one important thing when using `AuthorPage#getContent` - it implicitly changes mode from Edit to Preview mode to be able to get it's markup and doesn't return to the Edit mode after that due to performance reasons. If you would want to test multiple components it is better to change the mode once, then return to the edit mode manually. Below you can find example snippet which is responsible for that:
+
+```java
+import com.cognifide.qa.bb.aem.touch.pageobjects.touchui.GlobalBar;
+
+//..
+  @Inject
+  private GlobalBar globalBar;
+//...
+  @After
+  public void cleanUp() {
+    globalBar.switchToEditMode();
+    parsys = pages.getParsys(PAGE_TITLE);
+    page.deleteComponent(parsys, TEXT_COMP_NAME);
+  }
+``` 
+
+This method removes previously inserted component but at first it ensures that the actual mode is the Edit mode.
