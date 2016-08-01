@@ -14,7 +14,7 @@ Text - Update&Read:
   parsys: /par
 ```
 
-The original data-path attribute of parsys is ```/content/geometrixx/en/toolbar/search/jcr:content/par``` but the part up to `jcr:content` is obsolete. If you want to read more about providing data-path attributes please refer to [[Component descriptions]] tutorial.
+The original data-path attribute of parsys is ```/content/geometrixx/en/toolbar/search/jcr:content/par``` but the part up to `jcr:content` is redundant. If you want to read more about providing data-path attributes please refer to [[Component descriptions]] tutorial.
 
 ## Obtaining and using pages from configuration
 
