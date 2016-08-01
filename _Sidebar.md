@@ -57,3 +57,4 @@
     * [[Component descriptions]]
     * [[Working with parsys]]
     * [[Component configurer]]
+    * [[Component content]]
