@@ -19,6 +19,7 @@
   * [[Properties injection]]
 * [[Working with multiple threads]]
 * Tips and tricks
+  * [[Best Practices]]
   * [[Adding Cucumber to JUnit project]]
   * [[Adding JUnit to Cucumber project]]
 
