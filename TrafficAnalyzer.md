@@ -82,6 +82,7 @@ public void i_have_opened_Feedback_page_with_capture() throws Throwable {
  
 @Then("stores init has fired")
 public void stores_init_has_fired() {
+//Check that request path starts with a parameter and contains query parameter
     trafficLogAnalyzer.assertContains(
             pathStartsWith("/etc/clientcontext/default/content/jcr:content/stores.init.js").add(
             queryParamWithValueExists("path", "/content/geometrixx/en/toolbar/feedback")
