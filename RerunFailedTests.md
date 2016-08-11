@@ -12,7 +12,8 @@ To record information about failed test use annotation @StoreFailedResults.
     tags = {"@aemCheckbox", "~@disabled"},
     glue = "com.cognifide.qa"
 )
-//...
+public class AemCheckboxTest {
+}
 ```
 
 After this, information about failed tests will be stored in provided file.
@@ -29,7 +30,7 @@ To rerun failed tests use standard Bobcumber runner. In cucumber features option
     glue = "com.cognifide.qa"
 )
 public class RerunFailedTests {
-//...
+}
 ```
 
 > Feature files should be stored in project resources.
