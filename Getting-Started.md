@@ -26,19 +26,22 @@ You can select an archetype that suits your project and process best.
 In order to generate new project from archetype please type following command in the command line:
 
 ```
-//TODO
-mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=5-SNAPSHOT
+mvn archetype:generate \
+        -DarchetypeGroupId=com.cognifide.qa.bb \
+        -Dfilter=bobcat
 ```
 
 Select an archetype you want to generate:
 
 ```
-//TODO
-1:  -> com.cognifide.qa.bb:bobcat-archetype-bdd (-)
-2: -> com.cognifide.qa.bb:bobcat-archetype (-)
+Choose archetype:
+1: remote -> com.cognifide.qa.bb:bobcat-archetype (Basic Bobcat archetype.)
+2: remote -> com.cognifide.qa.bb:bobcat-archetype-aem (Basic AEM Bobcat archetype)
+3: remote -> com.cognifide.qa.bb:bobcat-archetype-aem-bdd (AEM BDD Bobcat archetype)
+4: remote -> com.cognifide.qa.bb:bobcat-archetype-bdd (BDD Bobcat archetype)
 ```
 
-Select newest available version, e.g. 1.0.0 and define following properties:
+Select archetype version and define following properties:
 
 ```
 Define value for property 'groupId': : com.cognifde.qa.bb
