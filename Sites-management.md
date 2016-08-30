@@ -42,9 +42,9 @@ public class SiteadminTest {
   * [[Publish and unpublish|Sites publish and unpublish]]
   * [[Delete page|Sites delete page]]
   * [[Copy and move page|Sites copy and move]]
-  * [[Check page presence|Sites check page presence]]
-  * [[Wait for page count|Sites wait page count]]
-  * [[Check if subPages present|Sites check subpages]]
+  * [[Check page presence|Sites miscelaneous(#check-page-presence)]]
+  * [[Wait for page count|Sites miscelaneous(#wait-for-page-count)]]
+  * [[Check if subPages are present|Sites miscelaneous(#check-if-subpages-are-present)]]
 
 ## ChildPageRow class
 
@@ -54,7 +54,7 @@ As `AEM Sites` is used to maintain pages, we can have access to single page's in
   * page title
   * page href
   * ability to select page in the list
-  * getting [[PageModificationInfo|Sites PageModificationInfo]] of the page
-  * getting [[PageActivationStatus|Sites PageActivationStatus]] of the page
+  * getting [[PageModificationInfo|Sites ChildPageRow(#pagemodificationinfo)]] of the page
+  * getting [[PageActivationStatus|Sites ChildPageRow(#pageactivationstatus)]] of the page
   
 More detailed documentation is available on the [[ChildPageRow class|Sites ChildPageRow]] page.
