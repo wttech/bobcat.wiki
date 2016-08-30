@@ -125,7 +125,9 @@ public class FieldsModule extends AbstractModule {
   protected void configure() {
     Multibinder<DialogField> fieldsBinder = Multibinder.newSetBinder(binder(), DialogField.class);
     fieldsBinder.addBinding().to(TextField.class);
- }
+  }
+//...
+}
 ```
 
 This module registers the `Textfield` dialog field and makes it usable.
