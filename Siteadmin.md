@@ -14,6 +14,9 @@ Bobcat provides classes that allows to perform actions on AEM Classic Site Admin
   * SiteAdminActionBar (marked by red color) - included in SideAdminGrid - actions available from action bar
   * SiteAdminGridRow (marked by black color) - included in SideAdminGrid - single row
   
+ For use with AEM 6.1 SP1 we have to use `SiteadminPage.java` from package `com.cognifide.qa.bb.aem.touch.siteadmin.aem61`.
+ For use with AEM 6.2 we have to use `SiteadminPage.java` from package `com.cognifide.qa.bb.aem.touch.siteadmin.aem62`.
+  
 ## Usage Examples
 For all available methods please look into javadoc
 
