@@ -4,7 +4,7 @@ TrafficAnalyzer provides a set of tools that lets you capture and analyze networ
 
 ##How to start?
 Add dependencies to your POM file:
-```
+```xml
 <dependency>
     <groupId>com.cognifide.qa.bb</groupId>
     <artifactId>bb-traffic</artifactId>
