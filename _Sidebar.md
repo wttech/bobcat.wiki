@@ -35,7 +35,7 @@
     * [[Adding component to a parsys|Adding-a-component-into-parsys]]
     * [[Editing component|Editing-a-component]]
     * [[Summary|Summary]]
-* AEM Classic Authoring Advanced usage
+2. AEM Classic Authoring Advanced usage
   * [[Siteadmin|Siteadmin]] 
     * [[Activate and Deactivate Page|Activate and Deactivate Page in AEM]]
   * [[Sidekick|Sidekick]]   
@@ -53,10 +53,22 @@
   * [[Storing component configurations]]
  * [[Working with packages|PackageHandlers]]
  * [[Jcr Support|JcrSupport]]
-2. Authoring tutorial - Touch UI
+3. Authoring tutorial - Touch UI
   * Adding and editing a component
     * [[Adding a new page]]
     * [[Component descriptions]]
     * [[Working with parsys]]
     * [[Component configurer]]
     * [[Component content]]
+  * Sites management tutorial
+    * [[Sites management]]
+    * SiteadminPage operations 
+      * [[Open sites in context|Sites open in context]]
+      * [[Create new page|Sites create new page]]
+      * [[Publish and unpublish|Sites publish and unpublish]]
+      * [[Delete page|Sites delete page]]
+      * [[Copy and move page|Sites copy and move]]
+      * [[Check page presence|Sites check page presence]]
+      * [[Wait for page count|Sites wait page count]]
+      * [[Check if subPages present|Sites check subpages]]
+    * [[ChildPageRow class|Sites ChilePageRow]]
