@@ -44,7 +44,7 @@ public class SidekickGridRow {
 }
 ```
 
-We we have locator set in Page Object it very easy to find it. We just have to use @FindPageObject.
+We we have locator set in Page Object it is very easy to find it. We just have to use @FindPageObject.
 
 ```java
 @PageObject
