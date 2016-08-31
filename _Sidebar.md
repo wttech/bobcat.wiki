@@ -10,7 +10,8 @@
       * [[Drag and drop within frames|Drag-And-Drop-within-frames]]
 * Cucumber enhancements
   * [[Sharing information between steps|ScenarioContext]]
-  * [[Rerun failed tests|RerunFailedTests]]
+  * [[Rerun failed cucumber tests|RerunFailedTests]]
+  * [[Rerun failed junit tests |JUnit-Tests-Retry]]
 * [[Traffic analyzer|TrafficAnalyzer]]
 * [[Email support|EmailGuide]]
 * [[Reporting]]
