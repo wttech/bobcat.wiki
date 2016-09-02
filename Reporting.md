@@ -26,7 +26,7 @@ Property file `report.properties` contains two properties that control behavior 
 ## Logging utilities
 
 Following logging utilities are available:
-* `Logger` – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
+* `ReportEntryLogger` – a basic logger that allows manual creation of log entries (common set of info, warning, error entries; allows also manual creation of sub-reports),
 * `@Subreport` annotation + associated interceptor.
 
 These utilities create log entries and store them in a in-memory collection. When reported is used, these entries are present in the report.
@@ -34,22 +34,23 @@ Logging sub-module contains two additional loggers that listen to web driver eve
 
 ### Logger
 
-You can create log entries manually using a Logger.
-To get access to the Logger, inject it into your class:
+You can create log entries manually using a `ReportEntryLogger`.
+To get access to the `ReportEntryLogger`, inject it into your class:
 
 ```java
-import com.cognifide.qa.bb.logging.Logger;
+import com.cognifide.qa.bb.logging.ReportEntryLogger;
  
 // ....
  
-@Inject
-private Logger logger;
+    @Inject
+    private ReportEntryLogger reportEntryLogger;
 ```
 
 ### Messages
-To put a custom message in the log, create an info entry:
+To put a custom message in the log, create an info / error entry:
 ```java
-logger.info("1");
+    reportEntryLogger.info("test info message");
+    reportEntryLogger.error("test error message");
 ```
 There are similar methods for warning and error entries.
 
@@ -58,7 +59,7 @@ There are similar methods for warning and error entries.
 To put a screenshot in the report, create a screenshot entry:
 
 ```java
-logger.screenshot();
+    reportEntryLogger.screenshot("test screenshot");
 ```
 
 Bobcat will ask web driver to take a screenshot, store the screenshot in a file and create a log entry pointing to the file.
@@ -67,13 +68,13 @@ If you don't have an active web driver instance and try to create a screenshot, 
 
 ### WebDriver events
 
-To add an event entry to the report, use Logger's "event" method:
+To add an event entry to the report, use ReportEntryLogger's "event" method:
 
 ```java
 long start = System.currentTimeMillis();
 checkPresenceOfSomeElement(".my.custom.locator");
 long end = System.currentTimeMillis();
-logger.event("checkingPresence", "By css (.my.custom.locator)", end - start);
+reportEntryLogger.event("checkingPresence", "By css (.my.custom.locator)", end - start);
 ```
 
 Logging submodule automatically logs all WebDriver events, so you will rarely need to use Logger's "event" method.
@@ -100,19 +101,19 @@ Another way to create a subreport is by invoking `startSubreport` and `endSubrep
 ```java
 @Test
 public void test() {
-    logger.info("1");
-    logger.screenshot();
-    logger.startSubreport("a");
-    logger.info("2");
+    reportEntryLogger.info("1");
+    reportEntryLogger.screenshot();
+    reportEntryLogger.startSubreport("a");
+    reportEntryLogger.info("2");
     someMethod();
-    logger.screenshot();
-    logger.info("3");
-    logger.endSubreport("a");
-    logger.info("4");
-    logger.startSubreport("b");
-    logger.info("5");
-    logger.startSubreport("c");
-    logger.info("6");
+    reportEntryLogger.screenshot();
+    reportEntryLogger.info("3");
+    reportEntryLogger.endSubreport("a");
+    reportEntryLogger.info("4");
+    reportEntryLogger.startSubreport("b");
+    reportEntryLogger.info("5");
+    reportEntryLogger.startSubreport("c");
+    reportEntryLogger.info("6");
 }
 ```
 Please notice that:
