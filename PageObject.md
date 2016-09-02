@@ -23,6 +23,46 @@ public class LoginPage {
 
 Page HTML details are hidden in the login() method, so user doesn't have to know all <input> fields identifiers, etc.
 
+## @PageObject locators and @FindPageObject
+
+Below you can find a decription how to use PageObject annotation with @FindBy. However in many cases we can use more simple way by using locators.
+If we know css or xpath for our page object we can use it with our @PageObject
+
+Here are two examples
+
+```java
+@PageObject(css = "div.taglabel")
+@Frame("$cq")
+public class AemTagItem {
+...
+}
+
+
+@PageObject(xpath = "//div[contains(@class, 'x-grid3-body')]/div")
+public class SidekickGridRow {
+... 
+}
+```
+
+We have locator set in Page Object it is very easy to find it. We just have to use @FindPageObject.
+
+```java
+@PageObject
+@Frame("$cq")
+@DialogComponent("tags")
+public class AemTags implements Iterable<AemTagItem>, Configurable {
+
+...
+
+  @FindPageObject
+  private List<AemTagItem> items;
+
+...
+}
+```
+
+We our page object has locator set and we inject it using @FindPageObject then Bobcat will find it for us.
+
 ## @FindBy annotations
 Writing webDriver.findElement(...) is not very efficient. Luckily, Selenium provides the PageFactory util class that allows us to use @FindBy annotations. You don't have to call the PageFactory manually. If you annotate the class with @PageObject, Bobcat will do it for you:
 

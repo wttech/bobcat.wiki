@@ -17,7 +17,7 @@ titleSmall:
       value: Small
 ```
 
-The `titleSmall` key is used for obtain this particular configuration as there can be more of them. Just below there is a name of the component which is also a key of the appropriate component description. Below that there is a list of dialog fields we want to configure. In this example the Dialog Configurer will type into the text field value "test test test". The next dialog field is of type SELECT which is selecting an option from dropdown by visible text. In this case "Small" option will be chosen. When a dialog field has no label, we don't have to provide it. In such case the first dialog field of provided type will be matched as a subject to configure.
+The `titleSmall` key is used for obtain this particular configuration as there can be more of them. Just below there is a name of the component which is also a key of the appropriate component description. Below that there is a list of dialog fields we want to configure. In this example the Dialog Configurer will type into the text field value "test test test". The next dialog field is of type SELECT which is selecting an option from dropdown by visible text. In this case "Small" option will be chosen. When a dialog field has no label, we don't have to provide it. In such case the first dialog field of provided type will be matched as a subject for configuration.
 
 ## Complex fields
 
@@ -125,7 +125,9 @@ public class FieldsModule extends AbstractModule {
   protected void configure() {
     Multibinder<DialogField> fieldsBinder = Multibinder.newSetBinder(binder(), DialogField.class);
     fieldsBinder.addBinding().to(TextField.class);
- }
+  }
+//...
+}
 ```
 
 This module registers the `Textfield` dialog field and makes it usable.
