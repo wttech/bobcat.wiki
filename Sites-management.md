@@ -15,7 +15,7 @@ Several operations are supported, i.e. creating, copying, moving, activating. Th
 
 To operate using SiteadminPage class we need be logged in to AEM author instance. It can be done using `AemLogin` class as in example below :
 
-```
+```java
 public class SiteadminTest {
 
   @Inject
