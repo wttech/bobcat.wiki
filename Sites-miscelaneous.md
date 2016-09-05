@@ -8,7 +8,7 @@ To do so, we need to use `isPagePresent(String title)` method.
 
 Example code below : 
 
-```
+```java
 @Test
   public void shouldCheckIfPageExists() {
     siteadminPage.open(“/content/ourPagesParent”);
@@ -22,7 +22,7 @@ When current context is modified, for example, the page was pasted in current sc
 
 Example code below : 
 
-```
+```java
 @Test
   public void shouldWaitForPageCount() {
     siteadminPage.open(“/content/pathWithSubPages”);
@@ -41,7 +41,7 @@ We can do that using *hasSubpages()* method.
 
 Example code below : 
 
-```
+```java
 @Test
   public void shouldCheckIfContextHasSubpages() {
     siteadminPage.open(“/content/pathWithSubPages”);
