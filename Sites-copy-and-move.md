@@ -10,7 +10,7 @@ Copying functionality is provided by `SiteadminPage.copyPage(String title, Strin
 
 We can check the example code below to enquire how to copy page to a location :
 
-```
+```java
 @Test
 Public void shouldCopyPage() {
     siteadminPage.copyPage(“existing Page”, “/content/example/existingPath”);
@@ -23,7 +23,7 @@ Moving functionality is provided by `SiteadminPage.movePage(String title, String
 
 Example code regarding moving of page :
 
-```
+```java
 @Test
 public void shouldMovePage() {
     siteadminPage.movePage(“existing Page”, “/content/example/existingPath”);
