@@ -71,4 +71,4 @@
       * [[Check page presence|Sites-miscelaneous#check-page-presence]]
       * [[Wait for page count|Sites-miscelaneous#wait-for-page-count]]
       * [[Check if subPages are present|Sites-miscelaneous#check-if-subpages-are-present]]
-    * [[ChildPageRow class|Sites ChilePageRow]]
+    * [[ChildPageRow class|Sites ChildPageRow]]
