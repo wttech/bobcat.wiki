@@ -8,7 +8,7 @@ Let’s say, we want to open siteadmin in context of */content/geometrixx-outdoo
 
 Assuming, we have a SiteadminPage instance, all we need to do is :
  
-```
+```java
 @Test
 Public void shouldOpenSiteadminInDesiredContext() {
     siteadminPage.open(“/content/geometrixx-outdoors-mobile”);
