@@ -54,7 +54,7 @@ As `AEM Sites` is used to maintain pages, we can have access to single page's in
   * page title
   * page href
   * ability to select page in the list
-  * getting [[PageModificationInfo|Sites ChildPageRow(#pagemodificationinfo)]] of the page
-  * getting [[PageActivationStatus|Sites ChildPageRow(#pageactivationstatus)]] of the page
+  * getting [[PageModificationInfo|Sites-ChildPageRow#pagemodificationinfo]] of the page
+  * getting [[PageActivationStatus|Sites-ChildPageRow#pageactivationstatus]] of the page
   
 More detailed documentation is available on the [[ChildPageRow class|Sites ChildPageRow]] page.
