@@ -8,7 +8,7 @@
   
   Example code below:
   
-  ```
+  ```java
   @Test
   public void shouldGetChildPageRowInstance() {
     ChildPageRow childPageRow = siteadminPage.getPageFromList("examplePage");
@@ -21,7 +21,7 @@
 
   Example code :
 
-  ```
+  ```java
   @Test
   public void shouldGetPagesTitle() {
     String title = siteadminPage.getPageFromList("examplePage").getTitle();
@@ -33,7 +33,7 @@
   
   Example code :
   
-  ```
+  ```java
   @Test
    public void shouldGetPagesHref() {
      String pageLink = siteadminPage.getPageFromList("examplePage").getHref();
@@ -46,7 +46,7 @@ Back to [[Sites management]]
   
   Example code :
   
-  ```
+  ```java
   @Test
    public void shouldSelectPage() {
      siteadminPage.getPageFromList("examplePage").select();
@@ -58,7 +58,7 @@ Back to [[Sites management]]
   
   Example code : 
   
-  ```
+  ```java
   @Test
   public void shouldClickPage() {
     siteadminPage.getPageFromList("examplePage").click();
@@ -74,7 +74,7 @@ Back to [[Sites management]]
   To get instance we need a `ChildPageRow` instance and execute it's `getModificationInfo()` method.
   
   Example code : 
-  ```
+  ```java
   @Test
   public void shouldGetPageModificationInformation() { 
     ChildPageRow childPageRow = siteadminPage.getPageFromList("examplePage");
@@ -96,7 +96,7 @@ Back to [[Sites management]]
   To get instance we need a `ChildPageRow` instance and execute it's `getPageActivationStatus()` method.
   
   Example code : 
-  ```
+  ```java
   @Test
   public void shouldGetPageActivationInformation() {
     ChildPageRow childPageRow = siteadminPage.getPageFromList("examplePage");
