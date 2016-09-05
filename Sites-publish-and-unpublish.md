@@ -14,7 +14,7 @@ Using AEM Sites page, we can do several operations regarding page activation.
 #### Publish page
 
 Assuming, that we have a existing page that can be published, we can use this example code :
-```
+```java
 @Test
 Public void shouldPublishPage() {
 	siteadminPage.publishPage(“example existing page”);
@@ -25,7 +25,7 @@ Public void shouldPublishPage() {
 
 Assuming, we have a existing page that can be unpublished, we can use example code below:
  
-```
+```java
 @Test
 Public void shouldUnpublishPage() {
 	siteadminPage.unpublishPage(“example existing page”);
@@ -36,7 +36,7 @@ Public void shouldUnpublishPage() {
 
 To publish page later, we can use an example below:
 
-```
+```java
 @Test
 public void shouldPublishPageLaterProperly() {
     LocalDateTime exampleFutureTime = LocalDateTime.now().plusMonths(2).plusDays(1).plusMinutes(2);
@@ -48,7 +48,7 @@ public void shouldPublishPageLaterProperly() {
 
 Similarly to above example, to unpublish page we can use code below :
 
-```
+```java
 @Test
 public void shouldUnpublishPageLaterProperly() {
     LocalDateTime exampleFutureTime = LocalDateTime.now().plusMonths(2).plusDays(1).plusMinutes(2);
