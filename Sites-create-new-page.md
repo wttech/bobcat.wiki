@@ -6,7 +6,7 @@ We can create new page using SiteadminAction API using method createNewPage.
 Method exists in two versions : with and without page name argument.
  
 To create a page on certain path, we need a SiteadminPage instance, and run code below :
-```
+```java
 private void createPage() {
     String destinationPath = “/content/geometrixx-outdoors-mobile”;
     siteadminPage.open(destinationPath).createNewPage(“pageTitle”, “pageName”, "Template Name");
