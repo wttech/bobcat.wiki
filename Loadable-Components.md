@@ -101,4 +101,5 @@ This feature has it's limitations which should be mentioned:
 
 1. You cannot inject two Page Objects of the same type in one class. Exception will be thrown in such case.
 2. Loadable Components are strongly connected to class fields which they are annotating. When functionality of some component depend on other (f.e. like before providing value to some text box, a certain button should be clickable) then assuring that dependency is met shouldn't be done using Loadable Components.
-3. The entire mechanism does not support the "lazy approach". It means that each condition or condition tree will be evaluated at each time.  
+3. The entire mechanism does not support the "lazy approach". It means that each condition or condition tree will be evaluated at each time. 
+4. The implementations of `LoadableComponentCondition` should be public and have default public constructor only. 
