@@ -60,7 +60,7 @@ public class VisibilityCondition implements LoadableComponentCondition {
 }
 ```
 
-From now on, each time before performing some action on `button` field, the provided Condition will be evaluated. The key is to implement the `LoadableComponentCondition` interface with `check()` method. The subject that you are getting form method parameters is fully initialized field on which you have put the `@LoadableComponent` annotation - in this case the `button` Web Element from `CheckoutSection` class. What we are getting here is less code with reusable component that we can put on any field we want.
+From now on, each time before performing some action on `button` field, the provided Condition will be evaluated. The key is to implement the `LoadableComponentCondition` interface with `check()` method. The subject that you are getting form method parameters is fully initialized field on which you have put the `@LoadableComponent` annotation - in this case the `button` Web Element from `CheckoutSection` class. What we are getting here is less code with reusable component that we can put on any field we want. If you want you can put multiple `@LoadableComponent` annotations on a single field.
 
 ## Loadable components hierarchy
 
