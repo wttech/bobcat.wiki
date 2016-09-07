@@ -60,7 +60,7 @@ public class VisibilityCondition implements LoadableComponentCondition {
 }
 ```
 
-From now on, each time before performing some action on `button` field, the provided Condition will be evaluated. The key is to implement the `LoadableComponentCondition` interface with `check()` method. The subject that you are getting form method parameters is fully initialized field on which you have put the `@LoadableComponent` annotation - in this case the `button` Web Element from `CheckoutSection` class. What we are getting here is less code with reusable component that we can put on any field we want. If you want you can put multiple `@LoadableComponent` annotations on a single field.
+From now on, each time before performing some action on `button` field, the provided Condition will be evaluated. The key is to implement the `LoadableComponentCondition` interface with `check()` method. The subject that you are getting form method parameters is fully initialized field on which you have put the `@LoadableComponent` annotation - in this case the `button` WebElement from `CheckoutSection` class. What we are getting here is less code with reusable component that we can put on any field we want. If you want you can put multiple `@LoadableComponent` annotations on a single field.
 
 ## Loadable components hierarchy
 
@@ -77,6 +77,7 @@ Condition classes are provided in the `@LoadableComponent` annotation like this:
 @PageObject
 public class A {
 //...
+  @FindBy(css = ".someClass")
   @LoadableComponent(condClass = Condition2.class)  
   private B b;
 //...
@@ -86,12 +87,13 @@ public class A {
 @PageObject
 public class B {
 //...
+  @FindBy(css = ".someOtherClass")
   @LoadableComponent(condClass = Condition3.class)  
   private C c;
 //...
 }
 ```
-and so on. With such structure when invoking some method on Web Element button, the entire hierarchy of conditions is evaluated from the top to the bottom. In this case `Condition4` would be evaluated as the last one. 
+and so on. With such structure when invoking some method on Web Element `button`, the entire hierarchy of conditions is evaluated from the top to the bottom. In this case `Condition4` would be evaluated as the last one. 
 
 ## Limitations
 
