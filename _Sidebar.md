@@ -8,6 +8,7 @@
   * [[Actions|Bobcat-Actions]]
   * [[Working with frames|Frames]]
       * [[Drag and drop within frames|Drag-And-Drop-within-frames]]
+  * [[Loadable Components|Loadable-Components]]
 * Cucumber enhancements
   * [[Sharing information between steps|ScenarioContext]]
   * [[Rerun failed tests|RerunFailedTests]]
