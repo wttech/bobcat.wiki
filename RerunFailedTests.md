@@ -33,4 +33,13 @@ public class RerunFailedTests {
 }
 ```
 
+You can also specify, whether tests should rerun or not. Bobcumber saves statistics about failed tests, so you can specify percentage value of maximum tests to rerun. 
+It prevents from triggering tests that works, but failed on e.g. infrastructure issue.
+
+By default, Bobcumber stores statistics in `target/testsStatisticFile.properties` file, and `RerunFailedTests` runner allows maximum 10% of failed test that can be rerun. 
+When there's too many test failures, `TooManyTestsToRerunException` exception is thrown.
+
+To increase percentage value of maximum failed tests, simply override `bobcat.report.statistics.retryPercentage` property, 
+or pass that parameter with maven `-Dbobcat.report.statistics.retryPercentage=25`.
+
 > Feature files should be stored in project resources.
