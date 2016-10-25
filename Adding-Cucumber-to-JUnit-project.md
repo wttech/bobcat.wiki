@@ -27,9 +27,9 @@ public class CucumberInjectorSource implements InjectorSource {
 }
 ```
 
-* create cucumber-guice.properties under src/test/resources with path to CucumberInjectorSource
+* create `cucumber-guice.properties` under `src/test/resources` with fully qualified name of your `CucumberInjectorSource`
 ```properties
-guice.injector-source=com.cognifide.CucumberInjectorSource
+guice.injector-source=<your-package>.CucumberInjectorSource
 ```
 
 ### Create Hooks
