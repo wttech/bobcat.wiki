@@ -87,7 +87,7 @@ Feature: Login
     Then Authorization error message should appear
 ```
 
-As we can see, we have two Cucumber Tags defined here: _@serviceLogin_ which is on the Feature level and _@loginFailScenario_ which is placed on Scenario level. Now we can us it in our Test Runner to configure tags we want to run.
+As we can see, we have two Cucumber Tags defined here: _@serviceLogin_ which is on the Feature level and _@loginFailScenario_ which is placed on Scenario level. Now we can use it in our Test Runner to configure tags we want to run.
 
 ```java
 import com.cognifide.qa.bb.cumber.Bobcumber;
