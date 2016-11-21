@@ -18,7 +18,7 @@ Title:
 
 ## Data paths
 
-Datapath in YAML component description is a HTML data-attribute of a component truncated after `/jcr:content`. You can omit underscore and id after it as the component description mechanism only first characters. 
+Datapath in YAML component description is a HTML data-attribute of a component truncated after `/jcr:content`. You can omit underscore and id after it as the component description mechanism cuts them off (they are automatically by AEM for repeating elements).
 
 ![Data Path](./assets/data-path.png)
 
