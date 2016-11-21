@@ -1,7 +1,7 @@
 # Component descriptions
 
 ## Touch UI components breakdown
-Each Touch UI component consist of two main properties: datapath and a class name (fully qualified) which is page object responsible for managing the component. These properties should be defined in `component-descriptions.yaml` configuration file. You can find an example of such file below:
+Each Touch UI component consist of two main properties: datapath and a class name (fully qualified) which is page object responsible for managing the component. These properties should be defined in `component-descriptions.yaml` configuration file (Bobcat expects the file in `main/resources` folder). You can find an example of such file below:
 
 ```yaml
 Image: 
