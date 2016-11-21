@@ -1,7 +1,7 @@
 # Using Author Pages in Touch UI
 
 ## Defining test pages
-Using author pages on Touch UI is basing on YAML configuration file named `pages.yml` in wchich we are defining pages we want to use. The single configuration entry for a page consists of three elements:
+Using author pages on Touch UI is basing on YAML configuration file named `pages.yml` in wchich we are defining pages we want to use. The file should be put under `main/resources` folder in your project. The single configuration entry for a page consists of three elements:
 * key - human-readable key for obtaining concrete page in test class
 * path - path to the page (without edit.html prefix)
 * parsys - path to parsys obtained form `data-path` attribute from it's DOM element (can be truncated up to `/jcr:content`)
