@@ -272,7 +272,7 @@ public class WikipediaSteps {
     homePage.getSearchComponent().searchForQuery(query);
   }
 
-  @Then("^following page header is displayed:$")
+  @Then("^definition page with header \"(.*)\" is displayed$")
   public void followingPageHeaderIsDisplayed(String headerText) {
     assertThat("Definition page for " + headerText + " is not displayed",
             definitionPage.getHeading(), is(headerText));
