@@ -1,6 +1,6 @@
 # Component configurer
 
-The Dialog Configurer allows you to configure dialog fields with YAML configuration. There are some predefined field types, but you can write your own types if you want. At first let's take a look at the example of configuring Title component form Geometrixx site.
+The Dialog Configurer allows you to configure dialog fields with YAML configuration. There are some predefined field types, but you can write your own types if you want. At first let's take a look at the example of configuring Title component from Geometrixx site.
 
 ## Example configuration
 
