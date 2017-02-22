@@ -95,6 +95,37 @@ public class B {
 ```
 and so on. With such structure when invoking some method on Web Element `button`, the entire hierarchy of conditions is evaluated from the top to the bottom. In this case `Condition4` would be evaluated as the last one. 
 
+## Monitored methods
+
+##### Note: this feature will be available since 1.1.5 release
+
+By default, almost each of provided loadable conditions (except `ClickabilityCondition`) are listening to each of WebElement's method invocation. Invoking one of these is starting execution of loadable components condition hierarchy. 
+
+We can think of some situation where this is not needed - for example when we have visibility condition set and we're invoking `WebElement::getAttribute` method - in this case the visibility condition does not have to be met, as element can be present in the markup but not visible. Getting attributes from it won't break anything. For such cases we can determine which methods of WebElement class are monitored (loadable conditions hierarchy evaluations starts after invoking monitored method). The place in we can configure these methods is our `LoadableComponentCondition ` implementation. The interface `LoadableComponentCondition ` has method `#getMonitoredMethods` which can be overridden to provide a predefined set of metods (like interactive ones) or your full custom set of these. Take a look at the example:
+
+```java
+public class ClickabilityCondition implements LoadableComponentCondition {
+
+  @Inject
+  private BobcatWait wait;
+
+  @Override
+  public boolean check(Object object, LoadableComponent data) {
+    if (object instanceof WebElement) {
+      WebElement subject = (WebElement) object;
+      return wait.withTimeout(data.timeout()).until(ignored -> ExpectedConditions.
+              elementToBeClickable(subject), data.delay()).apply(null) != null;
+    }
+    throw new LoadableConditionException("Loadable Component Condition placed on not applicable field");
+  }
+
+  @Override
+  public List<String> getMonitoredMethods() {
+    return CommonMonitoredMethods.INTERACTIVE_METHODS.getMethodNames();
+  }
+}
+```
+
 ## Limitations
 
 This feature has it's limitations which should be mentioned:
