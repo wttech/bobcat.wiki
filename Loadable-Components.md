@@ -125,6 +125,14 @@ public class ClickabilityCondition implements LoadableComponentCondition {
   }
 }
 ```
+The below method is responsible for setting the monitored names to the particular loadable component condition.
+```java
+ @Override
+  public List<String> getMonitoredMethods() {
+    return CommonMonitoredMethods.INTERACTIVE_METHODS.getMethodNames();
+  }
+```
+This method tells that only interactive methods like: click, sendKeys, clear etc. should start evaluation of loadable conditions. You can provide your custom list of monitored method names here if you need.
 
 ## Limitations
 
