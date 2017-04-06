@@ -13,11 +13,12 @@ Before you start, make sure you have installed:
 Bobcat comes with four archetype versions:
 
 | Archetypes | Description|
-|---|---|---|
-| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]] | Bobcat Archetype with JUnit support |
-| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]] | Bobcat Archetype with Cucumber support |
+|---|---|
+| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]] | _Bobcat_ Archetype with JUnit support |
+| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]] | _Bobcat_ Archetype with Cucumber support |
 | [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]] | _Bobcat JUnit_ archetype enriched with AEM support |
 | [[Bobcat AEM BDD|https://github.com/cogbobcat/bobcat-archetype-aem-bdd]] | _Bobcat BDD_ archetype enriched with AEM support |
+| [[Bobcat Appium|https://github.com/Cognifide/bobcat-archetype-appium]] | _Bobcat_ archetype for mobile apps automation |
 
 You can select an archetype that suits your project and process best. 
 
