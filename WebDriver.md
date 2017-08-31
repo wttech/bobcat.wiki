@@ -23,7 +23,7 @@ webdriver.type=firefox
 Possible values:
 
 |value|comment|
-|---|---|---|
+|---|---|
 |firefox|additional property: webdriver.firefox.bin - for custom firefox installation|
 |chrome|additional property: webdriver.chrome.driver - for chromedriver.exe location|
 |ie|additional property webdriver.ie.driver - for IEDriverServer.ece location|
