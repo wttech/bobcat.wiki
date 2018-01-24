@@ -14,17 +14,17 @@ Bobcat comes with four archetype versions:
 
 | Archetypes | Description|
 |---|---|
-| [[Bobcat JUnit|https://github.com/cogbobcat/bobcat-archetype]] | _Bobcat_ Archetype with JUnit support |
-| [[Bobcat BDD|https://github.com/cogbobcat/bobcat-archetype-bdd]] | _Bobcat_ Archetype with Cucumber support |
-| [[Bobcat AEM JUnit|https://github.com/cogbobcat/bobcat-archetype-aem]] | _Bobcat JUnit_ archetype enriched with AEM support |
-| [[Bobcat AEM BDD|https://github.com/cogbobcat/bobcat-archetype-aem-bdd]] | _Bobcat BDD_ archetype enriched with AEM support |
-| [[Bobcat Appium|https://github.com/Cognifide/bobcat-archetype-appium]] | _Bobcat_ archetype for mobile apps automation |
+| [Bobcat JUnit](https://github.com/cogbobcat/bobcat-archetype) | _Bobcat_ Archetype with JUnit support |
+| [Bobcat BDD](https://github.com/cogbobcat/bobcat-archetype-bdd) | _Bobcat_ Archetype with Cucumber support |
+| [Bobcat AEM JUnit](https://github.com/cogbobcat/bobcat-archetype-aem) | _Bobcat JUnit_ archetype enriched with AEM support |
+| [Bobcat AEM BDD](https://github.com/cogbobcat/bobcat-archetype-aem-bdd) | _Bobcat BDD_ archetype enriched with AEM support |
+| [Bobcat Appium](https://github.com/Cognifide/bobcat-archetype-appium) | _Bobcat_ archetype for mobile apps automation |
 
 You can select an archetype that suits your project and process best. 
 
 #### Generating new project from archetype
 
-In order to generate new project from archetype please type following command in the command line:
+In order to generate a new project from archetype please type following command in the command line:
 
 ```
 mvn archetype:generate \
@@ -87,14 +87,14 @@ You can also switch from one approach to another using [adding Cucumber](https:/
 
 ### JUnit
 
-Let's write your first test case in Bobcat! The test will open wikipedia and search for 'hello world'.
+Let's write your first test case in Bobcat! The test will open Wikipedia and search for 'hello world'.
 
 #### Page Object
 
 Productive Developers are Smart and Lazy! That is why we created the @PageObject annotation. Use it to initialize your Page Factory.
 
 For our 'hello world' test case we will create three page object classes:
-* wikipedia home page
+* Wikipedia home page
 
 ```java
 package com.hello.world.wikipedia;
@@ -302,11 +302,11 @@ import cucumber.api.junit.Cucumber;
     glue = "com.hello.world"
 )
 public class WikipediaTest {
-  // This class is empty on  purpose - it's only a runner for cucumber tests.
+  // This class is empty on purpose - it's only a runner for cucumber tests.
 }
 ```
 
-Now you're ready to roll - just execute following command from the command line!
+Now you're ready to roll - just execute the following command from the command line!
 
 ```
 mvn clean test -Dtest=WikipediaTest -Pintegration
