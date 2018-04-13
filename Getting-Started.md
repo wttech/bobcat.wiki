@@ -1,84 +1,19 @@
 # How to write 'hello world' test case?
 
-Do you want to start playing with Bobcat framework? There is no easiest way as start by example. Let’s start and generate project from archetype.
-## Developer setup guide
+Do you want to start playing with Bobcat framework? There is no easier way than starting by example. 
+
+## Prerequisites
 Before you start, make sure you have installed:
 * JDK 1.8
 * Maven 3.3.3 or later
 
-## Archetype
+## Generating Bobcat new project
 
-#### Selecting version of Archetype
+We provide a handy Bobcat project template, which can generate your desired flavor of Bobcat configuration. Follow the instructions in the template's README: https://github.com/Cognifide/bobcat-gradle-template
 
-Bobcat comes with four archetype versions:
+## Configuring Bobcat
 
-| Archetypes | Description|
-|---|---|
-| [Bobcat JUnit](https://github.com/cogbobcat/bobcat-archetype) | _Bobcat_ Archetype with JUnit support |
-| [Bobcat BDD](https://github.com/cogbobcat/bobcat-archetype-bdd) | _Bobcat_ Archetype with Cucumber support |
-| [Bobcat AEM JUnit](https://github.com/cogbobcat/bobcat-archetype-aem) | _Bobcat JUnit_ archetype enriched with AEM support |
-| [Bobcat AEM BDD](https://github.com/cogbobcat/bobcat-archetype-aem-bdd) | _Bobcat BDD_ archetype enriched with AEM support |
-| [Bobcat Appium](https://github.com/Cognifide/bobcat-archetype-appium) | _Bobcat_ archetype for mobile apps automation |
-
-You can select an archetype that suits your project and process best. 
-
-#### Generating new project from archetype
-
-In order to generate a new project from archetype please type following command in the command line:
-
-```
-mvn archetype:generate \
-        -DarchetypeGroupId=com.cognifide.qa.bb \
-        -Dfilter=bobcat
-```
-
-Select an archetype you want to generate:
-
-```
-Choose archetype:
-1: remote -> com.cognifide.qa.bb:bobcat-archetype (Basic Bobcat archetype.)
-2: remote -> com.cognifide.qa.bb:bobcat-archetype-aem (Basic AEM Bobcat archetype)
-3: remote -> com.cognifide.qa.bb:bobcat-archetype-aem-bdd (AEM BDD Bobcat archetype)
-4: remote -> com.cognifide.qa.bb:bobcat-archetype-bdd (BDD Bobcat archetype)
-```
-
-Select archetype version and define following properties:
-
-```
-Define value for property 'groupId': : com.cognifde.qa.bb
-Define value for property 'artifactId': : hello-world
-Define value for property 'version':  1.0-SNAPSHOT: : 1.0.0
-Define value for property 'package':  com.cognifde.qa.bb: : com.hello.world
-```
-
-When the project is successfully created your console should display something like:
- 
-```
-[INFO] ----------------------------------------------------------------------------
-[INFO] Using following parameters for creating project from Archetype: bobcat-archetype:1.0.0
-[INFO] ----------------------------------------------------------------------------
-[INFO] Parameter: groupId, Value: com.cognifde.qa.bb
-[INFO] Parameter: artifactId, Value: hello-world
-[INFO] Parameter: version, Value: 1.0.0
-[INFO] Parameter: package, Value: com.hello.world
-[INFO] Parameter: packageInPathFormat, Value: com/hello/world
-[INFO] Parameter: package, Value: com.hello.world
-[INFO] Parameter: version, Value: 1.0.0
-[INFO] Parameter: groupId, Value: com.cognifde.qa.bb
-[INFO] Parameter: artifactId, Value: hello-world
-[INFO] project created from Archetype in dir: /bobcat-arch-testing/hello-world
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time: 16:56 h
-[INFO] Finished at: 2016-07-06T08:50:28+01:00
-[INFO] Final Memory: 12M/81M
-[INFO] ------------------------------------------------------------------------
-```
-
-#### Project structure
-
-Project structures for each archetype can be found in archetype README file.
+Please refer to [Configuring Bobcat](https://github.com/Cognifide/bobcat/wiki/Configuring-Bobcat).
 
 ## First test case
 
