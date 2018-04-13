@@ -1,6 +1,7 @@
 ### Getting started with Bobcat
 
 1. [[Getting started|Getting-Started]]
+* [[Configuring Bobcat|Configuring-Bobcat]]
 * Selenium enhancements
   * [[WebDriver|WebDriver]]
   * [[Page Object|PageObject]]
