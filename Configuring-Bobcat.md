@@ -55,4 +55,63 @@ tbd
 
 ## How Bobcat resolves its configuration
 
-tbd
+In general algorithm for resolving Bobcat configuration is following (you can look up the implementation in `ConfigStrategy#gatherProperties`):
+
+1. Read the default properties, defined in Bobcat internals.
+2. Read the user configuration, defined in your project.
+3. Override loaded properties with any properties passed in command line.
+4. Set System properties so they can be used by WebDriver internals.
+
+## Using the defined properties throughout your tests
+
+You can store not only Bobcat-specific properties in your configurations. You can define and load the same way anything that is related to your tests, e.g. your pages URLs.
+
+### Named injections
+
+To retrieve a property, you can use Guice's `@Inject` annotation with additional `@Named` annotation.
+As a parameter for `@Named` annotation, you use the name of the property you want to inject, just as defined in yoru config file.
+Here is an example:
+```java
+import com.google.inject.Inject;
+import com.google.inject.name.Named;
+//..
+@Inject
+@Named("homepage.url")
+private String homepageUrl;
+//..
+```
+
+## Injecting Properties class
+
+It is also possible to inject the Properties instance. This instance is initialized by Bobcat and contains all the properties that Bobcat found in your configuration file.
+
+Example:
+```java
+@Test
+public class MyTest{
+    // ...
+ 
+    @Inject
+    private Properties properties;
+ 
+    // ...
+}
+```
+
+
+Example usage:
+
+```java
+public void myTestCase() {
+//..
+   String homepageUrl = (String) properties.get("homepage.url");
+   bobcatWait.withTimeout(Timeouts.MEDIUM).until(
+       ExpectedConditions.urlToBe(homepageUrl));
+ //..
+}
+```
+
+The following code is responsible for getting property object of given key:
+```java
+properties.get("homepage.url")
+```
