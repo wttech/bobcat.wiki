@@ -81,7 +81,7 @@ private String homepageUrl;
 //..
 ```
 
-## Injecting Properties class
+### Injecting Properties class
 
 It is also possible to inject the Properties instance. This instance is initialized by Bobcat and contains all the properties that Bobcat found in your configuration file.
 
