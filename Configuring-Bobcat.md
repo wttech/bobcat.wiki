@@ -7,6 +7,8 @@ With release of 1.4.0 version, two ways of configuring the framework are availab
 
 > This configuration will become the default one in Bobcat 2.0. For now, you need to enable it. To do that, you need to run your tests with following system property: `bobcat.config=yaml`. You can set it, e.g. in Maven by adding `-Dbobcat.config=yaml` in the command line.
 
+> Important note! If you are using the re-run feature from bb-cumber module, then you need to stick to the legacy mode, since it relies on it a bit more heavily. Both the legacy and re-run feature are deprecated as of now and will be removed from 2.0.0, so you might reconsider using it anyways :smiley_cat: . 
+
 ### Configuration structure
 
 This mode is based on a single YAML file, placed at the root of your resources folder, named `config.yaml`.
@@ -51,7 +53,9 @@ contexts:
 
 ## Legacy configuration
 
-tbd
+The legacy mode of loading Bobcat configuration relies on a set of properties files. Bobcat Maven archetypes (that are deprecated now in favor of the Gradle template) create an example configuration that you can start using in your project.
+
+To point Bobcat to your configuration files, you need to set the `configuration.paths` system property. By default it points to `src/main/config` folder. All the files are being read from such directory and applied in alphabetical order - this means that if you have duplicated properties, the one that is present as the last one in your config files is applied.
 
 ## How Bobcat resolves its configuration
 
