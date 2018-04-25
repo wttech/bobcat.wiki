@@ -51,11 +51,30 @@ contexts:
 ```
 `property1` will end up with value `override`.
 
+### Additional contexts in separate files
+
+When having many properties to manage (e.g. a long list of page URLs), keeping all that info in a single file might become a bit cumbersome. That is why Bobcat allows you to load additional sets of data from separate files.
+
+Bobcat will look for a `contexts` folder under your resources and load all YAML files that are there (you can group those contexts easily in folders - Bobcat will scan the whole directory). Such files should have the following structure:
+
+```yaml
+context-name1:
+  property1: value1
+context-name2:
+  property2: value2
+```
+
+Bobcat will treat them as regular contexts in the main config file - all you have to do, to load them is to either add them to the `contexts` list in `config.yaml`, or provide them via command line by setting the `bobcat.config.contexts` System property.
+
+***
+
 ## Legacy configuration
 
 The legacy mode of loading Bobcat configuration relies on a set of properties files. Bobcat Maven archetypes (that are deprecated now in favor of the Gradle template) create an example configuration that you can start using in your project.
 
 To point Bobcat to your configuration files, you need to set the `configuration.paths` system property. By default it points to `src/main/config` folder. All the files are being read from such directory and applied in alphabetical order - this means that if you have duplicated properties, the one that is present as the last one in your config files is applied.
+
+***
 
 ## How Bobcat resolves its configuration
 
