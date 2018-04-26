@@ -37,6 +37,35 @@ contexts:
 
 Contexts are basically groups of properties that can be activated together. What are the possible use cases? For example your browser-specific WebDrivers configurations - you can have one context for a remote Selenium Grid, second for a local ChromeDriver, while the next two contain a set of properties defining your development environments, e.g. integration and staging.
 
+#### Example configuration
+
+```yaml
+default:
+  properties:
+    webdriver.defaultTimeout: 10
+    page.title.timeout: 30
+    thread.count: 3
+    webdriver.type: remote
+    webdriver.url: http://1.2.3.4:4444/wd/hub
+    webdriver.cap.recordVideo: false
+    webdriver.cap.maxInstances: 1
+    webdriver.cap.platform: LINUX
+  contexts: [dev, chrome]
+
+contexts:
+  chrome:
+    webdriver.cap.browserName: chrome
+  firefox:
+    webdriver.cap.browserName: firefox
+  dev:
+    author.url: https://dev-author.projectname.com
+    author.ip: http://1.2.3.4:4502
+    author.login: admin
+    author.password: ""
+    publish.url: https://dev.projectname.com
+    publish.ip: http://1.2.3.4:4503
+```
+
 ### Overrides
 
 Properties from contexts can override your default ones (or default Bobcat values), in case of the following config:
