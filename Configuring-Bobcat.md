@@ -64,6 +64,13 @@ contexts:
     author.password: ""
     publish.url: https://dev.projectname.com
     publish.ip: http://1.2.3.4:4503
+  prod:
+    author.url: https://author.projectname.com
+    author.ip: http://1.2.3.1:4502
+    author.login: bobcat
+    author.password: ""
+    publish.url: https://projectname.com
+    publish.ip: http://1.2.3.1:4503
 ```
 
 ### Overrides
