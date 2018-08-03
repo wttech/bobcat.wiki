@@ -1,5 +1,9 @@
 # Loadable Components. Bobcat Way.
 
+---
+:warning: **This functionality is deprecated since 1.5.0 and will be removed in Bobcat 2.0** :warning:
+---
+
 ## Overview 
 
 The `@LoadableComponent` is an annotation that aims to make writing Page Objects with less boilerplate code for ensuring that some certain condition have been met before running some method. The annotation keeps information about condition implementation which should be evaluated before running method from `WebElement` interface. Consider the following scenario: we want to click on _Confirm_ button but after it's got visible. The old approach would look like this:
